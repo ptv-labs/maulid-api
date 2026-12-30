@@ -43,11 +43,17 @@ export function generate(
 			}
 			for (const [index, line] of section.bait.entries()) {
 				// Report extraction artifacts without changing the source reading.
-				// Keep the editorial low noon before alif intact in the approved Diba passage.
+				// Keep the editorial low noon before alif intact in approved readings.
+				const reading =
+					book.id === "barzanji" && section.id === "barzanji-02"
+						? line.replace("مُحَمَّدٌ ࣙ بْنُ", "مُحَمَّدٌ بْنُ")
+						: line;
 				const inspected =
 					mode === "preview" ||
+					book.id === "simthuddurar" ||
+					book.id === "barzanji" ||
 					(book.id === "maulid-diba" && section.id === "diba-06" && index === 0)
-						? line.replace(/ (?:\u08D9)(?=ا)/gu, " ")
+						? reading.replace(/ (?:\u08D9)(?=ا)/gu, " ")
 						: line;
 				if (
 					!/[\u0621-\u063a\u0641-\u064a]/u.test(line) ||

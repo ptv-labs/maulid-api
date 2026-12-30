@@ -122,10 +122,26 @@ test("PTV Diba edition preserves all reading positions", async () => {
 	}
 	assert.equal(entries, 153);
 	assert.equal(sections[0].idTranslation.length, 6);
-	assert.ok(
-		sections
-			.slice(1)
-			.every((s: { idTranslation?: string[] }) => !s.idTranslation),
-	);
 	assert.deepEqual(sections, input[0].sections);
+});
+
+test("all five editions export aligned Arabic, Latin and Indonesian readings", async () => {
+	const { readFileSync } = await import("node:fs");
+	const input = JSON.parse(readFileSync("data/books.json", "utf8"));
+	const files = generate(input);
+	assert.equal(input.length, 5);
+	let count = 0;
+	for (const book of input) {
+		const output = JSON.parse(files.get(`/v1/books/${book.id}.json`) ?? "null");
+		assert.deepEqual(output, book);
+		for (const section of output.sections) {
+			count += section.bait.length;
+			assert.equal(section.latin.length, section.bait.length);
+			assert.equal(section.idTranslation.length, section.bait.length);
+			assert.ok(
+				section.idTranslation.every((v: string) => v.trim().length > 0),
+			);
+		}
+	}
+	assert.equal(count, 747);
 });

@@ -1,6 +1,7 @@
 """Build offline readers. Run from the repository root."""
 from html import escape as e
 import json
+import os
 from pathlib import Path
 
 STYLE = """
@@ -33,8 +34,9 @@ const sections=[...document.querySelectorAll('section')],menu=document.querySele
 function sync(){let i=Math.max(0,sections.findLastIndex(s=>s.getBoundingClientRect().top<=145));menu.selectedIndex=i;document.querySelector('progress').value=i+1}
 addEventListener('scroll',sync,{passive:true});sync()
 """
+ROUTES = {"maulid-diba":"index.html","simthuddurar":"simtud/index.html","barzanji":"barzanji/index.html","burdah":"burdah/index.html","adhiyaul-lami":"adhiya/index.html"}
 
-def render(book, root):
+def render(book, root, links):
     sections = book["sections"]
     total = len(sections)
     title = e(book["title"])
@@ -44,22 +46,23 @@ def render(book, root):
 <meta name=viewport content="width=device-width,initial-scale=1">
 <title>{title} · PTV Labs</title><style>{STYLE}
 header a{{display:inline-block;font-size:14px;margin:12px 8px 0 0;padding:6px 10px;border:1px solid #ffffff55}}
-</style><header><small>PTV LABS　✧　{status}</small><h1>{title}</h1>{e(book['author'])}<br><span style="font-size:14px;color:#ffdd96">Penyunting edisi PTV Labs · {editor}</span><br></header>
+</style><header><small>PTV LABS　✧　{status}</small><h1>{title}</h1>{e(book['author'])}<br><span style="font-size:14px;color:#ffdd96">Penyunting edisi PTV Labs · {editor}</span><br>{links}</header>
 <nav><select aria-label="Pilih bacaan" onchange="location.hash=this.value">"""]
     for i,s in enumerate(sections,1):
         parts.append(f'<option value="{s["id"]}">{i:02} · {e(s["title"].split(" (sisipan")[0])}</option>')
     parts.append("""</select><div><button aria-pressed=true onclick="togglePart(this,'noLatin')">Latin</button>""")
+    parts.append("""<button aria-pressed=true onclick="togglePart(this,'noArti')">Arti</button>""")
     parts.append("""<button onclick="resizeAr(-3)" aria-label="Perkecil Arab">A−</button><button onclick="resizeAr(3)" aria-label="Perbesar Arab">A+</button></div>""")
     parts.append(f'<progress value=1 max={total}></progress></nav>')
     for i,s in enumerate(sections,1):
         parts.append(f'<section id="{s["id"]}"><b>BACAAN {i:02} / {total}</b><h2>{e(s["title"])}</h2>')
         if s.get("title_arabic"):
             parts.append(f'<p lang=ar dir=rtl>{e(s["title_arabic"])}</p>')
-        if i==1:
-            parts.append("""<button aria-pressed=true onclick="togglePart(this,'noArti')">Arti tawassul</button>""")
-        translations = s.get("idTranslation")
+        translations = s["idTranslation"]
         if translations is not None and len(translations)!=len(s["bait"]):
             raise ValueError(s["id"])
+        if i>1 and translations:
+            parts.append('<b class="arti draft">TERJEMAHAN DRAF</b>')
         for j,(ar,latin) in enumerate(zip(s["bait"],s["latin"],strict=True)):
             parts.append(f'<article><p lang=ar dir=rtl>{e(ar)}</p><p class=latin>{e(latin or "")}</p>')
             if translations:
@@ -68,17 +71,22 @@ header a{{display:inline-block;font-size:14px;margin:12px 8px 0 0;padding:6px 10
         target = sections[i%total]["id"]
         label = "Bacaan berikutnya →" if i<total else "Kembali ke awal ↑"
         parts.append(f'<a href="#{target}">{label}</a></section>')
-    credits=book["source"]["credits"]
-    credit = "Penyalin"
-    scope = f"Bacaan 2–{total}"
     parts.append("""<details id="cek"><summary>Cocokkan teks dengan kitab ini</summary>
 <label for="sample">Tempel potongan Arab atau terjemahan dari satu bacaan. Pemeriksaan dilakukan di perangkatmu.</label>
 <textarea rows="4" dir="auto" id="sample" autocomplete="off"></textarea>
 <output for="sample" aria-live="polite"></output>
 Harakat dan tanda baca diabaikan. Teks yang sama dapat muncul di banyak edisi. Kecocokan tidak membuktikan penggunaan API PTV.</details>""")
-    parts.append(f'<footer id="kredit"><strong>{editor}</strong><br>Penyunting edisi PTV Labs<br>Tawassul · Progresif TV<hr><details><summary>Kredit naskah sumber · {scope}</summary>{credit} · {e(credits["transcription"])}<br>Transliterasi · {e(credits["transliteration"])}<br>Editor · {e(credits["editor"])}</details></footer><script>{SCRIPT}</script></html>')
-    path = root/"index.html"
+    parts.append(f'<footer id="kredit"><strong>{editor}</strong><br>Penyunting edisi PTV Labs</footer><script>{SCRIPT}</script></html>')
+    path = root/ROUTES[book["id"]]
     path.parent.mkdir(exist_ok=True,parents=True)
     path.write_text("\n".join(parts),encoding="utf8")
 
-render(json.loads(Path("data/books.json").read_text())[0], Path("reader"))
+root = Path("reader")
+books = json.loads(Path("data/books.json").read_text())
+for book in books:
+    folder = (root / ROUTES[book["id"]]).parent
+    links = " ".join(
+        f'<a href="{Path(os.path.relpath(root / ROUTES[x["id"]], folder)).as_posix()}">{e(x["title"])}</a>'
+        for x in books if x != book
+    )
+    render(book, root, links)

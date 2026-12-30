@@ -1,7 +1,7 @@
 {
   "name": "maulid-api",
   "version": "0.1.0",
-  "description": "Serve the PTV edition of Maulid Diba’ over HTTP or export static JSON.",
+  "description": "Serve five PTV Labs maulid editions over HTTP or export static JSON.",
   "scripts": {
     "test": "node --test test/*.ts",
     "build": "node src/build.ts",
