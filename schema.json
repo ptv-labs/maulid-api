@@ -1,0 +1,110 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "title",
+      "author",
+      "source",
+      "sections"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "title": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "author": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "source": {
+        "type": "object",
+        "required": [
+          "edition",
+          "reference",
+          "rights",
+          "evidence",
+          "reviewer",
+          "reviewed"
+        ],
+        "properties": {
+          "edition": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "reference": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "rights": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "evidence": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "reviewer": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "reviewed": {
+            "const": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "sections": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id",
+            "kind",
+            "title",
+            "pages",
+            "bait"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "kind": {
+              "enum": [
+                "fasal",
+                "mahalul-qiyam",
+                "doa"
+              ]
+            },
+            "title": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "pages": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "bait": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "[ء-ي]"
+              },
+              "minItems": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        "minItems": 1
+      }
+    },
+    "additionalProperties": false
+  }
+}
