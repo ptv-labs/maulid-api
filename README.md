@@ -1,8 +1,6 @@
 # Maulid API
 
-PTV Labs publishes five books with 92 sections and 747 entries, including headings and repeated responses. Use the offline reader, serve the generated JSON, or run the HTTP API. Muhammad Zidnal Falah has reviewed the Indonesian translations of all five books.
-
-Edition editor · Muhammad Zidnal Falah
+PTV Labs publishes five books with 92 sections and 747 entries, including headings and repeated responses. Use the offline reader, serve the generated JSON, or run the HTTP API.
 
 | Offline reader | API book ID | Sections | Entries |
 | --- | --- | ---: | ---: |
@@ -40,8 +38,10 @@ MIT covers code only. PTV reports permission to publish these five editions. Thi
 
 ## Development
 
-Run `npm run lint`, `npm test` and `npm run build`. For unpublished editions provide preview/books.json with reviewed=false and run `npm run preview` on port 3001. Separate preview books stay outside the release build. See source.translationStatus for the translation review status.
+Run `npm run lint`, `npm test` and `npm run build`. For unpublished editions provide preview/books.json with reviewed=false and run `npm run preview` on port 3001. Separate preview books stay outside the release build.
 
 ## Bahasa Indonesia
 
-Buka reader/index.html untuk membaca tanpa internet. Pilih bacaan melalui daftar di atas. Tombol Latin mengatur transliterasi. Tombol Arti menampilkan terjemahan Indonesia. Seluruh terjemahan sudah ditashih oleh Muhammad Zidnal Falah. A− dan A+ mengatur ukuran huruf Arab. Lisensi MIT hanya berlaku untuk kode.
+Buka reader/index.html untuk membaca tanpa internet. Pilih bacaan melalui daftar di atas. Tombol Latin mengatur transliterasi. Tombol Arti menampilkan terjemahan Indonesia. A− dan A+ mengatur ukuran huruf Arab. Lisensi MIT hanya berlaku untuk kode.
+
+Penyunting edisi PTV Labs · Muhammad Zidnal Falah
