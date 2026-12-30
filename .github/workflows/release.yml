@@ -1,0 +1,36 @@
+name: Package release
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - name: Build and publish archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="v$(node -p 'require("./package.json").version')"
+          json="maulid-json-$tag.zip"
+          reader="maulid-reader-$tag.zip"
+          (cd dist && zip -qr "../$json" v1)
+          zip -q "$json" README.md LICENSE CHANGELOG.md
+          zip -q "$reader" reader/index.html reader/*/index.html README.md LICENSE CHANGELOG.md
+          unzip -tq "$reader"
+          unzip -tq "$json"
+          gh release create "$tag" "$reader" "$json" --target "$GITHUB_SHA" --title "Maulid API $tag" --notes-file RELEASE.md
