@@ -51,7 +51,7 @@ def render(book, root, links):
     sections = book["sections"]
     base=Path('dist/v1/books')/book['id']
     profile=json.loads((base/'metadata.json').read_text())
-    plans={f.stem:json.loads(f.read_text())['sections'] for f in (base/'readings').glob('*.json')}
+    plans={f.stem:json.loads(f.read_text())['sections'] for f in sorted((base/'readings').glob('*.json'))}
     modes={'full':'Lengkap','short':'Ringkas','mahalul-qiyam':'Mahalul Qiyam','doa':'Do’a saja','without-tawassul':'Tanpa tawassul'}
     options=''.join(f'<option value="{k}">{v}</option>' for k,v in modes.items() if plans[k])
     total = len(sections)
