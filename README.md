@@ -1,18 +1,37 @@
-# Maulid API
+# Maulid API · 0.1.0
 
-Local TypeScript prototype. No published edition yet. Code is MIT. Each edition requires separate redistribution clearance.
+Read the PTV edition of Maulid Diba’ offline in [reader/index.html](reader/index.html), host the generated JSON, or run the local HTTP API. The catalog contains 29 sections and 153 entries, including headings and repeated responses.
 
-Use Node 24.12+ (24.x) and npm. Run `npm ci`, then `npm start`. In a second terminal run `curl http://127.0.0.1:3000/v1/books`. The initial response is `[]`.
+## Quick start
 
-|GET or HEAD|Static file under dist/|JSON response|
-|---|---|---|
-|/v1/books|v1/books.json|Array of id, title and author|
-|/v1/books/{id}|v1/books/{id}.json|Full edition with source and ordered sections|
+Use Node.js 24.12+ (24.x) and npm. From the repository root run `npm ci` then `npm start`. In another terminal run
 
-The local server also accepts the .json paths. Unknown resources return 404 and unsupported methods 405. Restart after changes. Run `npm run build` to regenerate dist/v1 from data/books.json. A static host only needs those files. No database required.
+```sh
+curl http://127.0.0.1:3000/v1/books
+curl http://127.0.0.1:3000/v1/books/maulid-diba
+```
 
-See [schema](schema.json) and [synthetic tests](test/api.ts). Each section has ordered Arabic bait strings. Use a separate edition ID for variants. Validation checks structure and unique IDs. Reviewers must verify wording and rights manually.
+| GET or HEAD | Static path under dist/ | Response |
+| --- | --- | --- |
+| /v1/books | v1/books.json | Array of id, title and author |
+| /v1/books/maulid-diba | v1/books/maulid-diba.json | Metadata and ordered sections |
+
+The API also accepts .json suffixes. Unknown resources return 404 and unsupported methods 405. Run `npm run build` to regenerate dist/v1 from data/books.json. Restart the server after edits. To rebuild the standalone reader use `python3 reader/render.py` with Python 3.10+.
+
+## Reading the data
+
+Use each section's stable id. For a given index i, bait[i] holds Arabic, latin[i] holds transliteration, idTranslation[i] holds Indonesian for Tawassul only and role[i] distinguishes heading, reading and response. A missing transliteration is null. Keep its position. Render Arabic with lang="ar" and dir="rtl". The pages field records a digital reading locator.
+
+The first section is PTV's six-part Tawassul. Section 17 is an inserted mahalul qiyam and 29 is the closing prayer. Editorial approval is by PTV. No independent scholarly certification is claimed. Two detached kasrah marks were repositioned in sections 16 and 29. The low noon before alif in section 6 is preserved.
+
+## Rights
+
+MIT covers code only. PTV supplied Tawassul and reports permission for sections 2–29. See source.credits for contributors. This package grants no additional licence to republish the text, transliteration or translation. Check permissions before redistributing content.
+
+## Development
+
+Run `npm run lint`, `npm test` and `npm run build`. For unpublished editions provide preview/books.json with reviewed=false and run `npm run preview` on port 3001. Drafts stay outside the release build.
 
 ## Bahasa Indonesia
 
-Jalankan `npm ci` lalu `npm start`. Katalog masih kosong sampai teks dan izin edisi pertama terverifikasi. Lisensi MIT hanya untuk kode.
+Buka reader/index.html untuk membaca tanpa internet. Pilih bacaan melalui daftar di atas. Tombol Latin mengatur transliterasi. Terjemahan hanya tersedia untuk tawassul. A− dan A+ mengatur ukuran huruf Arab. Lisensi MIT hanya berlaku untuk kode.

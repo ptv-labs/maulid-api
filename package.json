@@ -1,12 +1,13 @@
 {
   "name": "maulid-api",
   "version": "0.1.0",
-  "description": "",
+  "description": "Serve the PTV edition of Maulid Diba’ over HTTP or export static JSON.",
   "scripts": {
     "test": "node --test test/*.ts",
     "build": "node src/build.ts",
     "start": "npm run build && node src/server.ts",
-    "lint": "biome lint src test && tsc --noEmit"
+    "lint": "biome lint src test && tsc --noEmit",
+    "preview": "node src/preview.ts"
   },
   "keywords": [],
   "author": "",

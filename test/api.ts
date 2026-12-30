@@ -58,3 +58,74 @@ test("REST and static paths agree", async (t) => {
 		405,
 	);
 });
+
+test("flag extraction artifacts with a one-based line reference", () => {
+	for (const line of ["ـ", "ا�", "ا\u202b", "ا \u064e", "\u064fا"]) {
+		assert.throws(
+			() =>
+				generate([
+					{ ...book, sections: [{ ...section, bait: ["اختبار", line] }] },
+				]),
+			/fixture\/one\/bait\/2/,
+		);
+	}
+});
+test("preserve attached Arabic marks exactly", () => {
+	const bait = ["اِخْتِبَارٌ"];
+	const record = { ...book, sections: [{ ...section, bait }] };
+	assert.equal(
+		generate([record]).get("/v1/books/fixture.json"),
+		JSON.stringify(record),
+	);
+});
+test("drafts are isolated from release builds", () => {
+	const draft = { ...book, source: { ...book.source, reviewed: false } };
+	assert.throws(() => generate([draft]));
+	assert.throws(() => generate([book], "preview"));
+	assert.ok(generate([draft], "preview").has("/v1/books/fixture.json"));
+});
+test("preserve low noon before alif for preview and flag for release", () => {
+	const sections = [{ ...section, bait: ["نَبِيٌّ \u08d9اسْتَخَرْتُه"] }];
+	assert.throws(() => generate([{ ...book, sections }]), /Check Arabic/);
+	const draft = {
+		...book,
+		sections,
+		source: { ...book.source, reviewed: false },
+	};
+	assert.equal(
+		generate([draft], "preview").get("/v1/books/fixture.json"),
+		JSON.stringify(draft),
+	);
+});
+
+test("reject unaligned translations", () => {
+	assert.throws(
+		() => generate([{ ...book, sections: [{ ...section, latin: [] }] }]),
+		/Unaligned/,
+	);
+});
+test("PTV Diba edition preserves all reading positions", async () => {
+	const { readFileSync } = await import("node:fs");
+	const input = JSON.parse(readFileSync("data/books.json", "utf8"));
+	const result = generate(input).get("/v1/books/maulid-diba.json");
+	assert.ok(result);
+	const sections = JSON.parse(result).sections;
+	assert.equal(sections.length, 29);
+	assert.equal(sections[0].bait.length, 6);
+	assert.equal(sections[16].kind, "mahalul-qiyam");
+	assert.equal(sections[28].kind, "doa");
+	let entries = 0;
+	for (const s of sections) {
+		entries += s.bait.length;
+		for (const key of ["latin", "role"])
+			assert.equal(s[key].length, s.bait.length);
+	}
+	assert.equal(entries, 153);
+	assert.equal(sections[0].idTranslation.length, 6);
+	assert.ok(
+		sections
+			.slice(1)
+			.every((s: { idTranslation?: string[] }) => !s.idTranslation),
+	);
+	assert.deepEqual(sections, input[0].sections);
+});

@@ -56,6 +56,13 @@
           },
           "reviewed": {
             "const": true
+          },
+          "credits": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1
+            }
           }
         },
         "additionalProperties": false
@@ -98,6 +105,37 @@
                 "pattern": "[ء-ي]"
               },
               "minItems": 1
+            },
+            "title_arabic": {
+              "type": "string",
+              "minLength": 1
+            },
+            "latin": {
+              "type": "array",
+              "items": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              }
+            },
+            "idTranslation": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "role": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "reading",
+                  "response",
+                  "heading"
+                ]
+              }
             }
           },
           "additionalProperties": false
