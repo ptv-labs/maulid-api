@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0
+
+- Added five reading modes, recitation cues, optional personal Tawassul and offline controls.
+- Added book profiles, per-book quality checks and revision history.
+- Added plain Arabic output and transliteration variant search.
+- Corrected Indonesian spacing, capitalization and reduplication in 20 entries. Preserved Arabic and Latin.
+- Packaged the TypeScript SDK as an installable release archive.
+
 ## 1.0.0
 
 - Added section and entry routes with static JSON exports, language filters and paginated multilingual search.

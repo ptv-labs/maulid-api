@@ -20,6 +20,7 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
+      - run: python3 reader/render.py && git diff --exit-code -- reader
       - name: Build and publish archives
         env:
           GH_TOKEN: ${{ github.token }}
@@ -33,4 +34,7 @@ jobs:
           zip -q "$reader" reader/index.html reader/*/index.html README.md LICENSE CHANGELOG.md
           unzip -tq "$reader"
           unzip -tq "$json"
-          gh release create "$tag" "$reader" "$json" --target "$GITHUB_SHA" --title "Maulid API $tag" --notes-file RELEASE.md
+          npm pack ./sdk
+          sdk="ptv-labs-maulid-${tag#v}.tgz"
+          test -s "$sdk"
+          gh release create "$tag" "$reader" "$json" "$sdk" --target "$GITHUB_SHA" --title "Maulid API $tag" --notes-file RELEASE.md

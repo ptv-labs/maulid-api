@@ -1,3 +1,5 @@
+import { addCatalog } from "./catalog.ts";
+import { cue, type Role } from "../sdk/src/reading.ts";
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 import { Ajv } from "ajv";
@@ -32,7 +34,7 @@ export function generate(
 			bait: string[];
 			latin?: (string | null)[];
 			idTranslation?: string[];
-			role?: string[];
+			role?: Role[];
 		}[];
 	}[];
 	unique(books);
@@ -69,6 +71,7 @@ export function generate(
 			}
 		}
 		const root = `/v1/books/${book.id}`;
+		if (mode === "release") addCatalog(files, book, root);
 		files.set(`${root}.json`, JSON.stringify(book));
 		const index = book.sections.map((section, i) => {
 			const number = i + 1;
@@ -82,6 +85,7 @@ export function generate(
 					sectionNumber: number,
 					number: j + 1,
 					role: role?.[j],
+					cue: cue(section, j),
 					bait: arabic,
 					latin: latin?.[j],
 					idTranslation: idTranslation?.[j],

@@ -1,0 +1,265 @@
+{
+  "maulid-diba": {
+    "titleArabic": "مولد الديبعي",
+    "authorArabic": "عبد الرحمن بن علي الديبعي",
+    "region": "Yaman",
+    "biography": "Al-Diba’i adalah ulama hadits dan sejarawan dari Zabid, Yaman, yang hidup pada abad ke-15 dan ke-16.",
+    "history": "Kisah kelahiran dan sifat Baginda Nabi disusun dalam prosa dan syair. Di Indonesia, pembacaan Diba’ dikenal dalam tradisi diba’an.",
+    "genre": "maulid",
+    "revisions": [
+      {
+        "commit": "0bfaab89567cab48e1d69150421e5319da205729",
+        "summary": "Edisi Diba’ dengan tawassul, teks Arab, dan transliterasi."
+      },
+      {
+        "commit": "96ca325464454be3350c9201c44cf40da9775815",
+        "summary": "Terjemahan lengkap dan pembaca lima kitab."
+      },
+      {
+        "commit": "968984abe639ee318b7da55d6054107f0b25adc8",
+        "summary": "Penyesuaian kredit penyunting edisi."
+      },
+      {
+        "version": "1.1.0",
+        "summary": "Metadata kitab, panduan pembacaan, dan pemeriksaan teks.",
+        "changes": [
+          {
+            "sectionId": "diba-13",
+            "entry": 1,
+            "field": "idTranslation",
+            "before": "Hadits kedua riwayat dari ‘Atho bin Yasar dari Ka’ab Al-Ahbar telah berkata: Ayahku telah mengajarkan kepadaku kitab Taurat hingga tamat, kecuali selembar saja yang tidak diajarkan dan memasukkannya ke dalam peti. Maka setelah ayahku meninggal, aku membuka peti itu, ternyata selembar kitab Taurat tadi menerangkan tentang akan Iahirnya Baginda Nabi akhir zaman, yang tempat kelahirannya di kota Makkah dan dan hijrah ke Madinah serta kekuasaannya meluas ke negeri Syam.\n\nBeliau mencukur rambutnya dan berkain pada pinggangnya. Beliau adalah sebaik-baiknya para nabi, dan umatnya juga sebaik-baik umat. Mereka bertakbir mengagungkan kebesaran Allah Yang Mahatinggi atas segala kemuliaan. Mereka berbaris pada waktu shalat sebagaimana barisan mereka di dalam peperangan.\n\nHati mereka adalah kitab sucinya. Mereka selalu memuji Allah dalam keadaan suka dan duka. Sepertiga dari mereka masuk surga tanpa dihisab, sepertiga lagi datang dengan dosa-dosanya, lalu diampuni. Dan yang sepertiga lainnya datang dengan dosa-dosa dan kesalahan-kesalahan besar.\n\nMaka Allah Ta’ala berfirman kepada malaikat: Pergilah dan timbanglah amal perbuatan mereka. Lalu para malaikat berkata: Wahai Tuhan kami, telah kami dapatkan mereka melampaui batas dalam menyia-nyiakan dirinya sendiri, dan kami dapatkan amal-amal mereka penuh dari dosa-dosa seperti besarnya gunung-gunung.\n\nPada sisi lainnya mereka sungguh bersaksi bahwa tidak ada Tuhan melainkan Allah dan sesungguhnya Baginda Nabi Muhammad ﷺ itu adalah utusan Allah.",
+            "after": "Hadits kedua riwayat dari ‘Atho bin Yasar dari Ka’ab Al-Ahbar telah berkata: Ayahku telah mengajarkan kepadaku kitab Taurat hingga tamat, kecuali selembar saja yang tidak diajarkan dan memasukkannya ke dalam peti. Maka setelah ayahku meninggal, aku membuka peti itu, ternyata selembar kitab Taurat tadi menerangkan tentang akan Iahirnya Baginda Nabi akhir zaman, yang tempat kelahirannya di kota Makkah dan hijrah ke Madinah serta kekuasaannya meluas ke negeri Syam.\n\nBeliau mencukur rambutnya dan berkain pada pinggangnya. Beliau adalah sebaik-baiknya para nabi, dan umatnya juga sebaik-baik umat. Mereka bertakbir mengagungkan kebesaran Allah Yang Mahatinggi atas segala kemuliaan. Mereka berbaris pada waktu shalat sebagaimana barisan mereka di dalam peperangan.\n\nHati mereka adalah kitab sucinya. Mereka selalu memuji Allah dalam keadaan suka dan duka. Sepertiga dari mereka masuk surga tanpa dihisab, sepertiga lagi datang dengan dosa-dosanya, lalu diampuni. Dan yang sepertiga lainnya datang dengan dosa-dosa dan kesalahan-kesalahan besar.\n\nMaka Allah Ta’ala berfirman kepada malaikat: Pergilah dan timbanglah amal perbuatan mereka. Lalu para malaikat berkata: Wahai Tuhan kami, telah kami dapatkan mereka melampaui batas dalam menyia-nyiakan dirinya sendiri, dan kami dapatkan amal-amal mereka penuh dari dosa-dosa seperti besarnya gunung-gunung.\n\nPada sisi lainnya mereka sungguh bersaksi bahwa tidak ada Tuhan melainkan Allah dan sesungguhnya Baginda Nabi Muhammad ﷺ itu adalah utusan Allah."
+          },
+          {
+            "sectionId": "diba-17",
+            "entry": 34,
+            "field": "idTranslation",
+            "before": "Engkau adalah Maha Pengampun kesalahan kesalahan dan dosa yang merusakkan.",
+            "after": "Engkau adalah Maha Pengampun kesalahan-kesalahan dan dosa yang merusakkan."
+          },
+          {
+            "sectionId": "diba-22",
+            "entry": 1,
+            "field": "idTranslation",
+            "before": "Kemudian malaikat mengatakan: “Wahai kekasih Sang Maha Pengasih”, seandainya kamu tahu kebaikan apa yang dikehendaki darimu, maka kamu pasti akan tahu kadar derajatmu atas selainmu. Sehingga bertambah-tambah rasa bahagia dan senangmu, keelokan dan cahayamu. Wahai Muhammad! Berilah kabar gembira! Sesungguhnya ketinggian ilmumu telah tersebar beritanya ke seluruh alam.\n\nPara makhluk merasa bahagia sebab kedatanganmu. Tidak ada satu pun makhluk yang diciptakan Allah melainkan datang kepadamu, siap taat menjalankan perintahmu. Terhadap ucapanmu, siap mendengarkan. Kelak akan datang kepadamu seekor onta, meminta pertolongan dengan janjimu.\n\nBiawak dan rusa, keduanya bersaksi atas risalahmu. Pepohonan, rembulan, dan serigala, mereka mengucap kenabianmu dari dekat. Kendaraanmu adalah Buraq. Pada keindahanmu, ia senantiasa merindukan. Dan jibril adalah pengkabar kerajaanmu, benar benar telah mengumumkan sebutanmu ke seluruh penjuru ufuq.\n\nRembulan diperintah untuk terbelahm adalah untuk kamu. Setiap makhluk di semesta, tidak sabar menunggu kemunculanmu, menunggu bersinarnya cahayamu.",
+            "after": "Kemudian malaikat mengatakan: “Wahai kekasih Sang Maha Pengasih”, seandainya kamu tahu kebaikan apa yang dikehendaki darimu, maka kamu pasti akan tahu kadar derajatmu atas selainmu. Sehingga bertambah-tambah rasa bahagia dan senangmu, keelokan dan cahayamu. Wahai Muhammad! Berilah kabar gembira! Sesungguhnya ketinggian ilmumu telah tersebar beritanya ke seluruh alam.\n\nPara makhluk merasa bahagia sebab kedatanganmu. Tidak ada satu pun makhluk yang diciptakan Allah melainkan datang kepadamu, siap taat menjalankan perintahmu. Terhadap ucapanmu, siap mendengarkan. Kelak akan datang kepadamu seekor onta, meminta pertolongan dengan janjimu.\n\nBiawak dan rusa, keduanya bersaksi atas risalahmu. Pepohonan, rembulan, dan serigala, mereka mengucap kenabianmu dari dekat. Kendaraanmu adalah Buraq. Pada keindahanmu, ia senantiasa merindukan. Dan jibril adalah pengkabar kerajaanmu, benar-benar telah mengumumkan sebutanmu ke seluruh penjuru ufuq.\n\nRembulan diperintah untuk terbelahm adalah untuk kamu. Setiap makhluk di semesta, tidak sabar menunggu kemunculanmu, menunggu bersinarnya cahayamu."
+          },
+          {
+            "sectionId": "diba-27",
+            "entry": 1,
+            "field": "idTranslation",
+            "before": "Tidak ada keraguan kata memuji yang di tujukan kepada Baginda Nabi dimana sifat-sifatnya sudah disebut dalam Al-Qur’an. Telah di uraikan pula keutamaanya dalam kitab Taurat, Injil, Zabur dan Al-Qur’an. Dan Allah telah mengumpulkan kepada Baginda Nabi antara melihat Dzatnya dan menerima firman-NyaDan Ia menggabungkan nama-Nya dan nama Baginda Nabi untuk mengingatkan akan tingginya derajat Baginda Nabi. Dan Ia menjadikan rahmat dan cahaya untuk alam semesta. Sebab kelahiran Baginda Nabi, Allah penuhi hati manusia dengan rasa gembira.",
+            "after": "Tidak ada keraguan kata memuji yang di tujukan kepada Baginda Nabi dimana sifat-sifatnya sudah disebut dalam Al-Qur’an. Telah di uraikan pula keutamaanya dalam kitab Taurat, Injil, Zabur dan Al-Qur’an. Dan Allah telah mengumpulkan kepada Baginda Nabi antara melihat Dzatnya dan menerima firman-Nya. Dan Ia menggabungkan nama-Nya dan nama Baginda Nabi untuk mengingatkan akan tingginya derajat Baginda Nabi. Dan Ia menjadikan rahmat dan cahaya untuk alam semesta. Sebab kelahiran Baginda Nabi, Allah penuhi hati manusia dengan rasa gembira."
+          }
+        ]
+      }
+    ]
+  },
+  "simthuddurar": {
+    "titleArabic": "سمط الدرر",
+    "authorArabic": "علي بن محمد بن حسين الحبشي",
+    "region": "Hadramaut, Yaman",
+    "biography": "Habib Ali al-Habsyi adalah ulama dan penyair Hadramaut yang mengajar di Seiwun pada abad ke-19 hingga awal abad ke-20.",
+    "history": "Karya ini dikenal juga sebagai Maulid Habsyi. Untaian kisah dan pujian kepada Baginda Nabi dibaca dalam majelis maulid di Hadramaut dan Nusantara.",
+    "genre": "maulid",
+    "revisions": [
+      {
+        "commit": "96ca325464454be3350c9201c44cf40da9775815",
+        "summary": "Terjemahan lengkap dan pembaca lima kitab."
+      },
+      {
+        "commit": "968984abe639ee318b7da55d6054107f0b25adc8",
+        "summary": "Penyesuaian kredit penyunting edisi."
+      },
+      {
+        "version": "1.1.0",
+        "summary": "Metadata kitab, panduan pembacaan, dan pemeriksaan teks.",
+        "changes": [
+          {
+            "sectionId": "simtud-02",
+            "entry": 1,
+            "field": "idTranslation",
+            "before": "Dengan nama Allah, Yang Maha Pengasih lagi Maha Penyayang. Segala puji bagi Allah, yang sangat teguh kekuasaan-Nya. Sangat jelas bukti-bukti kebenaran-Nya. Terbentang luas kedermawanan dan kemurahan-Nya. Mahatinggi kemuliaan-Nya, Mahaagung kedudukan-Nya. Diciptakan segalanya dengan penuh hikmah.\n\nLalu diliputinya dengan ilmu-NYa. Dihamparkan bagi mereka limpahan karunia-Nya. Denqan kadar pembagian yang ditentukan dalam kehendak-Nya. Maka diutus kepada mereka, demi rahmat-Nya. seorang termulia di antara makhluk-Nya. terkemuka di antara hamba-hamba-Nya. lradah-Nya yang azali menghendaki, Mencipta hamba yang sangat dikasihi ini.\n\nMaka tersebarlah pancaran kemuliaannya. Di alam nyata ataupun tersembunyi.Aduhai, betapa agung anugerah ini. Dilimpahkan oleh Dia Yang Maha Pemurah, Maha Pemberi. Betapa tinggi nilai keutamaan ini. Datang dari Tuhan Sumber segala ihsan. Karunia sangat sempurna. Dalam bentuk insan terpuji.\n\nKehadirannya mengharumi segenap penjuru. Menghiasnya dengan sulaman indah penuh keagungan.",
+            "after": "Dengan nama Allah, Yang Maha Pengasih lagi Maha Penyayang. Segala puji bagi Allah, yang sangat teguh kekuasaan-Nya. Sangat jelas bukti-bukti kebenaran-Nya. Terbentang luas kedermawanan dan kemurahan-Nya. Mahatinggi kemuliaan-Nya, Mahaagung kedudukan-Nya. Diciptakan segalanya dengan penuh hikmah.\n\nLalu diliputinya dengan ilmu-Nya. Dihamparkan bagi mereka limpahan karunia-Nya. Denqan kadar pembagian yang ditentukan dalam kehendak-Nya. Maka diutus kepada mereka, demi rahmat-Nya. seorang termulia di antara makhluk-Nya. terkemuka di antara hamba-hamba-Nya. lradah-Nya yang azali menghendaki, Mencipta hamba yang sangat dikasihi ini.\n\nMaka tersebarlah pancaran kemuliaannya. Di alam nyata ataupun tersembunyi.Aduhai, betapa agung anugerah ini. Dilimpahkan oleh Dia Yang Maha Pemurah, Maha Pemberi. Betapa tinggi nilai keutamaan ini. Datang dari Tuhan Sumber segala ihsan. Karunia sangat sempurna. Dalam bentuk insan terpuji.\n\nKehadirannya mengharumi segenap penjuru. Menghiasnya dengan sulaman indah penuh keagungan."
+          },
+          {
+            "sectionId": "simtud-04",
+            "entry": 1,
+            "field": "idTranslation",
+            "before": "Aku bersaksi, tidak ada Tuhan selain Allah. Maha Esa, tidak ada sekutu bagi-NYa. Kesaksian terucapkan dengan lisan. Mengungkap ketulusan dan kepatuhan. Yang terkandung dalam hati sanubari. Memperteguh tonggak-tonggak iman. Yang tertanam jauh di dalam dada. Rahasia haqiqahnya tampak hanya bagi mereka.\n\nYang tulus patuh tidak ada sedikit pun ragu padanya. Dan aku bersaksi bahwasannya. Sayyidina Muhammad adalah hamba Allah. Yang benar dalam ucapan dan perbuatannya. Dan menyampaikan atas nama Allah. Apa yang harus disampaikan. Kepada hamba-hamba-Nya. Tentang yang diwajibkan atau yang dianjurkan-Nya.\n\nDialah hamba Allah yang diutus. Kepada penghuni alam seluruhnya. Pembawa berita gembira di samping ancaman derita. Maka ia pun menyampaikan risalah. Dan menunaikan amanah. Sehingga umat dalam jumlah besar. Memperoleh hidayah Allah dengan perantaraannya. Jadilah ia pelita penerang dan bulan purnama.\n\nBagi pencari cahaya penembus kejahilan gelap gulita Aduhai, betapa agung karunia Allah. Dilimpahkan atas manusia. Betapa luas nikmat Allah bertebaran hikmahnya. Di lautan dan daratan luas merata. Ya Allah, ya Tuhan kami. Limpahkan shalawat dan salam. Yang terbesar dan mencakup segalanya.\n\nSangat suci, luas jangkauannya. Atas diri insan ini. Yang dengan seksama memenuhi kewajiban perhambaan pada Tuhannya. Dengan menyandang segala sifat sempurna. Dan bersungguh-sungguh dalam berbakti kepada llahi. Serta menghadapkan diri kepada-Nya. Dengan sebaik dan sesempurna cara.\n\nShalawat rahmat yang mengukuhkan. Jalinan ikatan dengan pribadinya. Bagi si pembaca shalawat atas dirinya. Menjadikan hatinya terang benderang. Tersentuh nur kecintaan dan kerinduan padanya. Dan memasukkannya dengan inayah Allah. ke dalam kelompoknya. Demikian pula atas segenap keluarganya.\n\nSerta para sahabatnya. Yang menduduki puncak derajat yang tinggi. Karena dekat kepadanya. Dan bernaung di bawah bayangbayang kemuliaan sejati. Dengan mencintainya sepenuh hati. Shalawat dan salam tanpa henti. Selama embusan angin mengharumi mayapada.\n\nMenyebar sebutan indah mereka semuanya.",
+            "after": "Aku bersaksi, tidak ada Tuhan selain Allah. Maha Esa, tidak ada sekutu bagi-Nya. Kesaksian terucapkan dengan lisan. Mengungkap ketulusan dan kepatuhan. Yang terkandung dalam hati sanubari. Memperteguh tonggak-tonggak iman. Yang tertanam jauh di dalam dada. Rahasia haqiqahnya tampak hanya bagi mereka.\n\nYang tulus patuh tidak ada sedikit pun ragu padanya. Dan aku bersaksi bahwasannya. Sayyidina Muhammad adalah hamba Allah. Yang benar dalam ucapan dan perbuatannya. Dan menyampaikan atas nama Allah. Apa yang harus disampaikan. Kepada hamba-hamba-Nya. Tentang yang diwajibkan atau yang dianjurkan-Nya.\n\nDialah hamba Allah yang diutus. Kepada penghuni alam seluruhnya. Pembawa berita gembira di samping ancaman derita. Maka ia pun menyampaikan risalah. Dan menunaikan amanah. Sehingga umat dalam jumlah besar. Memperoleh hidayah Allah dengan perantaraannya. Jadilah ia pelita penerang dan bulan purnama.\n\nBagi pencari cahaya penembus kejahilan gelap gulita Aduhai, betapa agung karunia Allah. Dilimpahkan atas manusia. Betapa luas nikmat Allah bertebaran hikmahnya. Di lautan dan daratan luas merata. Ya Allah, ya Tuhan kami. Limpahkan shalawat dan salam. Yang terbesar dan mencakup segalanya.\n\nSangat suci, luas jangkauannya. Atas diri insan ini. Yang dengan seksama memenuhi kewajiban perhambaan pada Tuhannya. Dengan menyandang segala sifat sempurna. Dan bersungguh-sungguh dalam berbakti kepada llahi. Serta menghadapkan diri kepada-Nya. Dengan sebaik dan sesempurna cara.\n\nShalawat rahmat yang mengukuhkan. Jalinan ikatan dengan pribadinya. Bagi si pembaca shalawat atas dirinya. Menjadikan hatinya terang benderang. Tersentuh nur kecintaan dan kerinduan padanya. Dan memasukkannya dengan inayah Allah. ke dalam kelompoknya. Demikian pula atas segenap keluarganya.\n\nSerta para sahabatnya. Yang menduduki puncak derajat yang tinggi. Karena dekat kepadanya. Dan bernaung di bawah bayangbayang kemuliaan sejati. Dengan mencintainya sepenuh hati. Shalawat dan salam tanpa henti. Selama embusan angin mengharumi mayapada.\n\nMenyebar sebutan indah mereka semuanya."
+          },
+          {
+            "sectionId": "simtud-05",
+            "entry": 1,
+            "field": "idTranslation",
+            "before": "Amma ba’du. Manakala iradat Allah dalam ilmu-Nya yang qadim. Berkenan menampakkan inti kekhususan, bagi manusia yang mulia. Dengan keutamaan dan penghormatan. Terwujudlah dengan kodrat gemilang. Nikmat llahiyang luas merata. Serta anugerah-Nya yang melimpah ruah. Maka terkuaklah karsa cipta-Nya.\n\nDi alam mutlak tidak berbatas. Menyingkap “keindahan” disaksikan pandangan mata. Mencakup segala sifat keindahan dan keelokan sempurna. Dan berpindah-pindahlah ia dengan segala barokah. Dalam sulbi-sulbi dan rahim-rahim yang mulia. Tidak ada satu pun sulbi yang merangkumnya.\n\nKecuali memperoleh nikmat Allah yang sempurna. Seperti bulan purnama. Berpindah-pindah dalam orbitnya. Agar setiap tempat yang didiaminya. Ataupun jalan yang dilaluinya. Meraih kemuliaan tidak terhingga. Demikianlah ditetapkan dalam suratan takdir azali. Menampakkan rahasia nur ini.\n\nHanya dalam diri mereka. Yang memperoleh kekhususan dan keistimewaan. Sehingga tiap kediamannya. Selalu dalam sulbi-sulbi megah dan anggun. Serta rahim-rahim yang suci bersih. Sampai tiba saat ia datang ke alam nyata. Sebagai manusia, tidak sama dengan manusia biasa.\n\nSeperti nur cahaya benderang. Penampilannya mencengangkan akal dan pikiran. Maka tergeraklah jiwa dan semangat penulis ini. Mencatat apa yang sampai kepadanya. Tentang keajaiban nur mulia ini. Meski lidah tidak’kan mampu mengungkap sifat-sifatnya walaupun sekelumit atau lebih sedikit.\n\nTapi sekadar penawar hati para pendengar. Yang termasuk kalangan khusus di antara kaum mukminim. Dan penghibur mereka yang terpaut hatinya. Pada pesona nur Yang terang ini. Sebab bagaimana mungkin. Pena para penulis mampu melukis. Tentang segala sesuatu yang bersangkutan.\n\nDengan manusia Paling utama. Di antara manusia seluruhnYa. Namun hatiku tergerak. Menuliskan yang kuhafal selama ini. Tentang riwayat hidup manusia termulia. Di antara makhluk semuanya. Juga tentang karunia agung yang dilimpahkan Allah. Pada peristiwa kelahirannya. Yang meliputi seluruh penghuni alam semesta.\n\nDan panji-panjinya yang berkibar megah. Di segenap penjuru jagat raya. Terus-menerus sepanjang pergantian hari, bulan, dan tahun. Semuanya itu didorong semata-mata. Oleh kegandrunganku pada pribadi luhur ini. Serta kerinduanku ‘tuk mendengarkan selalu. Sebutan sifat-sifatnya yang serba agung.\n\nDan kiranya Allah berkenan melipatgandakan manfaatnya. Bagi si pembicara ataupun pendengarnya. Sehingga keduanya’kan memasuki pintu syafa’at. Dan menghirup sejuknya kenikmatan itu.",
+            "after": "Amma ba’du. Manakala iradat Allah dalam ilmu-Nya yang qadim. Berkenan menampakkan inti kekhususan, bagi manusia yang mulia. Dengan keutamaan dan penghormatan. Terwujudlah dengan kodrat gemilang. Nikmat llahiyang luas merata. Serta anugerah-Nya yang melimpah ruah. Maka terkuaklah karsa cipta-Nya.\n\nDi alam mutlak tidak berbatas. Menyingkap “keindahan” disaksikan pandangan mata. Mencakup segala sifat keindahan dan keelokan sempurna. Dan berpindah-pindahlah ia dengan segala barokah. Dalam sulbi-sulbi dan rahim-rahim yang mulia. Tidak ada satu pun sulbi yang merangkumnya.\n\nKecuali memperoleh nikmat Allah yang sempurna. Seperti bulan purnama. Berpindah-pindah dalam orbitnya. Agar setiap tempat yang didiaminya. Ataupun jalan yang dilaluinya. Meraih kemuliaan tidak terhingga. Demikianlah ditetapkan dalam suratan takdir azali. Menampakkan rahasia nur ini.\n\nHanya dalam diri mereka. Yang memperoleh kekhususan dan keistimewaan. Sehingga tiap kediamannya. Selalu dalam sulbi-sulbi megah dan anggun. Serta rahim-rahim yang suci bersih. Sampai tiba saat ia datang ke alam nyata. Sebagai manusia, tidak sama dengan manusia biasa.\n\nSeperti nur cahaya benderang. Penampilannya mencengangkan akal dan pikiran. Maka tergeraklah jiwa dan semangat penulis ini. Mencatat apa yang sampai kepadanya. Tentang keajaiban nur mulia ini. Meski lidah tidak’kan mampu mengungkap sifat-sifatnya walaupun sekelumit atau lebih sedikit.\n\nTapi sekadar penawar hati para pendengar. Yang termasuk kalangan khusus di antara kaum mukminim. Dan penghibur mereka yang terpaut hatinya. Pada pesona nur Yang terang ini. Sebab bagaimana mungkin. Pena para penulis mampu melukis. Tentang segala sesuatu yang bersangkutan.\n\nDengan manusia Paling utama. Di antara manusia seluruhnya. Namun hatiku tergerak. Menuliskan yang kuhafal selama ini. Tentang riwayat hidup manusia termulia. Di antara makhluk semuanya. Juga tentang karunia agung yang dilimpahkan Allah. Pada peristiwa kelahirannya. Yang meliputi seluruh penghuni alam semesta.\n\nDan panji-panjinya yang berkibar megah. Di segenap penjuru jagat raya. Terus-menerus sepanjang pergantian hari, bulan, dan tahun. Semuanya itu didorong semata-mata. Oleh kegandrunganku pada pribadi luhur ini. Serta kerinduanku ‘tuk mendengarkan selalu. Sebutan sifat-sifatnya yang serba agung.\n\nDan kiranya Allah berkenan melipatgandakan manfaatnya. Bagi si pembicara ataupun pendengarnya. Sehingga keduanya’kan memasuki pintu syafa’at. Dan menghirup sejuknya kenikmatan itu."
+          },
+          {
+            "sectionId": "simtud-06",
+            "entry": 1,
+            "field": "idTranslation",
+            "before": "Kini tiba saat penaku ini. Menggoreskan yang digerakkan jari tanganku. Yang bisa terjangkau oleh pikiran. Tentang sifat hamba yang sempurna dan dikasihi ini, serta perilakunya yang terluhur di antara semua perilaku. Dan di sinilah sepatutnya kutuliskan. Apa yang telah sampai ke pengetahuanku.\n\nTentang berita dan kisah insan tercinta ini. Agar kalam dan keftas memperoleh kemuliaan. Pendengaran dan penglihatan pun berkesempatan, Bertamasya dalam taman-tamannya yang indah memesona. Telah sampai kepada kami. Dalam hadits-hadits yang masyhur. Bahwa sesuatu yang mula pertama dicipta Allah.\n\nIalah nur yang tersimpan dalam pribadi ini. Maka nur insan tercinta inilah. Makhluk pertama muncul di alam semesta. Darinya bercabang seluruh wujud ini. Ciptaan demi ciptaan. Yang baru datang ataupun yang sebelumnya. Sebagai mana di riwayatk an Abdurrazzaq. Dengan sanadnya yang sampai pada Jabir bin Abdullah Al- Anshari, semoga Allah meridhai keduanya.\n\nBahwa ia pernah bertanya, “Demi ayah dan ibuku, ya Baginda Rasulullah, Beri tahukanlah kepadaku tentang sesuatu. Yang diciptakan Allah sebelum segalanya yang lain. Jawab beliau, “Wahai Jabir, sesungguhnya Allah, Telah menciptakan nur nabimu, Muhammad, dari nur-Nya. Sebelum sesuatu yang lain”. Dan telah diriwayatkan oleh Abu Hurairah, Bahwa Baginda Nabi ﷺ telah bersabda, ‘Aku adalah yang pertama di aqtara para nabi dalam penciptaan. Namun yang terakhir dalam keiasulan…”.\n\nBanyak pula riwayat lain menyatakan. Bahwa beliaulah yang pertama adanya. Dan termulia di antara mereka semua. Dan manakala “kebahagiaan abadi” menampakkan. Pengamatannya yang tersembunyi. Mengkhususkan manusia yang dipilihnya. Dengan kekhususan yang sempurna. Dititipkannya nur benderang ini.\n\nPada berbagai sulbi dan rahim yang dimuliakan, di antara penghunijagat raya. Dan berpindah-pindahlah ia, dari sulbiAdam, Nuh, dan lbrahim. Sehingga pada akhirnya. Sampailah ia ke ayahandanya. Yang terpilih menerima kehormatan tidak terhingga: Abdullah bin Abdul Muththalib yang bijak dan benribawa.\n\nSerta ibundanya, Aminah, yang mulia. Yang selalu merasa aman dan tenteram. Meski di tengah apa saja yang menggelisahkan. Maka disambutlah ia oleh sutbi Abdullah. Dan diteruskan kepada Aminah, istrinya. Yang merangkumnya dengan penuh kasih sayang. Demi menjaga dan memelihara mutiara sangat berharga.\n\nDengan pertolongan Allah, yang selalu mendampinginya. la pun mengandungnya di bawah pengawasan Allah. Dengan segala kemudahan dan keringanan. Tidak ada sedikit pun berat terasa. Ataupun sakit diderita. Bulan demi bulan berlalu. Sampai hampir tiba saatnya. Kandungan itu lahir ke alam nyata.\n\nAgar luapan keutamaannya. Menggenangi penghuni alam semesta. Tebaran keluhuranya. Melingkungi mereka semua.",
+            "after": "Kini tiba saat penaku ini. Menggoreskan yang digerakkan jari tanganku. Yang bisa terjangkau oleh pikiran. Tentang sifat hamba yang sempurna dan dikasihi ini, serta perilakunya yang terluhur di antara semua perilaku. Dan di sinilah sepatutnya kutuliskan. Apa yang telah sampai ke pengetahuanku.\n\nTentang berita dan kisah insan tercinta ini. Agar kalam dan keftas memperoleh kemuliaan. Pendengaran dan penglihatan pun berkesempatan, Bertamasya dalam taman-tamannya yang indah memesona. Telah sampai kepada kami. Dalam hadits-hadits yang masyhur. Bahwa sesuatu yang mula pertama dicipta Allah.\n\nIalah nur yang tersimpan dalam pribadi ini. Maka nur insan tercinta inilah. Makhluk pertama muncul di alam semesta. Darinya bercabang seluruh wujud ini. Ciptaan demi ciptaan. Yang baru datang ataupun yang sebelumnya. Sebagai mana di riwayatk an Abdurrazzaq. Dengan sanadnya yang sampai pada Jabir bin Abdullah Al- Anshari, semoga Allah meridhai keduanya.\n\nBahwa ia pernah bertanya, “Demi ayah dan ibuku, ya Baginda Rasulullah, Beri tahukanlah kepadaku tentang sesuatu. Yang diciptakan Allah sebelum segalanya yang lain. Jawab beliau, “Wahai Jabir, sesungguhnya Allah, Telah menciptakan nur nabimu, Muhammad, dari nur-Nya. Sebelum sesuatu yang lain”. Dan telah diriwayatkan oleh Abu Hurairah, Bahwa Baginda Nabi ﷺ telah bersabda, ‘Aku adalah yang pertama di aqtara para nabi dalam penciptaan. Namun yang terakhir dalam keiasulan…”.\n\nBanyak pula riwayat lain menyatakan. Bahwa beliaulah yang pertama adanya. Dan termulia di antara mereka semua. Dan manakala “kebahagiaan abadi” menampakkan. Pengamatannya yang tersembunyi. Mengkhususkan manusia yang dipilihnya. Dengan kekhususan yang sempurna. Dititipkannya nur benderang ini.\n\nPada berbagai sulbi dan rahim yang dimuliakan, di antara penghunijagat raya. Dan berpindah-pindahlah ia, dari sulbi Adam, Nuh, dan lbrahim. Sehingga pada akhirnya. Sampailah ia ke ayahandanya. Yang terpilih menerima kehormatan tidak terhingga: Abdullah bin Abdul Muththalib yang bijak dan benribawa.\n\nSerta ibundanya, Aminah, yang mulia. Yang selalu merasa aman dan tenteram. Meski di tengah apa saja yang menggelisahkan. Maka disambutlah ia oleh sutbi Abdullah. Dan diteruskan kepada Aminah, istrinya. Yang merangkumnya dengan penuh kasih sayang. Demi menjaga dan memelihara mutiara sangat berharga.\n\nDengan pertolongan Allah, yang selalu mendampinginya. la pun mengandungnya di bawah pengawasan Allah. Dengan segala kemudahan dan keringanan. Tidak ada sedikit pun berat terasa. Ataupun sakit diderita. Bulan demi bulan berlalu. Sampai hampir tiba saatnya. Kandungan itu lahir ke alam nyata.\n\nAgar luapan keutamaannya. Menggenangi penghuni alam semesta. Tebaran keluhuranya. Melingkungi mereka semua."
+          },
+          {
+            "sectionId": "simtud-16",
+            "entry": 5,
+            "field": "idTranslation",
+            "before": "AssaIamu ‘alayka ayyuhan-nabiyyu wa rahmatullahi wa barakatuh (Semoga keselamatan, kasih sayang, dan barokah dari Allah tercurah kepada Baginda Nabi Muhammad). (3x)",
+            "after": "Assalamu ‘alayka ayyuhan-nabiyyu wa rahmatullahi wa barakatuh (Semoga keselamatan, kasih sayang, dan barokah dari Allah tercurah kepada Baginda Nabi Muhammad). (3x)"
+          }
+        ]
+      }
+    ]
+  },
+  "barzanji": {
+    "titleArabic": "مولد البرزنجي",
+    "authorArabic": "جعفر بن حسن البرزنجي",
+    "region": "Madinah",
+    "biography": "Syekh Ja’far al-Barzanji adalah ulama abad ke-18 yang pernah menjadi mufti mazhab Syafi’i di Madinah.",
+    "history": "Karya yang dikenal dengan nama keluarga pengarangnya ini menceritakan nasab dan perjalanan hidup Baginda Nabi. Tradisi pembacaannya di Nusantara sering disebut berzanji.",
+    "genre": "maulid",
+    "revisions": [
+      {
+        "commit": "96ca325464454be3350c9201c44cf40da9775815",
+        "summary": "Terjemahan lengkap dan pembaca lima kitab."
+      },
+      {
+        "commit": "968984abe639ee318b7da55d6054107f0b25adc8",
+        "summary": "Penyesuaian kredit penyunting edisi."
+      },
+      {
+        "version": "1.1.0",
+        "summary": "Metadata kitab, panduan pembacaan, dan pemeriksaan teks.",
+        "changes": [
+          {
+            "sectionId": "barzanji-07",
+            "entry": 33,
+            "field": "idTranslation",
+            "before": "Hapuslah dosa dosa dariku dan ampunilah kesalahan kesalahanku.",
+            "after": "Hapuslah dosa-dosa dariku dan ampunilah kesalahan kesalahanku."
+          },
+          {
+            "sectionId": "barzanji-07",
+            "entry": 34,
+            "field": "idTranslation",
+            "before": "Engkau adalah Maha Pengampun kesalahan kesalahan dan dosa yang merusakkan.",
+            "after": "Engkau adalah Maha Pengampun kesalahan-kesalahan dan dosa yang merusakkan."
+          },
+          {
+            "sectionId": "barzanji-02",
+            "entry": 4,
+            "field": "idTranslation",
+            "before": "Alangkah mulianya keturunan yang disucikan oleh Allah Ta‘ala dari perzinaan Jahiliyyah.\nZain AlIraqi menuturkan dan meriwayatkannya di dalam karangannya yang bagus.",
+            "after": "Alangkah mulianya keturunan yang disucikan oleh Allah Ta‘ala dari perzinaan Jahiliyyah.\nZain Al-Iraqi menuturkan dan meriwayatkannya di dalam karangannya yang bagus."
+          },
+          {
+            "sectionId": "barzanji-10",
+            "entry": 1,
+            "field": "idTranslation",
+            "before": "Ketika beliau mencapai usia empat tahun, ibunya berangkat dengannya ke Madinah. Kemudian ia kembali lalu wafat di Abwa’ atau Syi‘bul Hajun. Lalu beliau dibawa oleh pengasuhnya, Ummu Aiman AlHabasyiah, yang nantinya beliau nikahkan dengan Zaid bin Haritsah, maula (bekas budak) beliau.\n\nUmmu Aiman memasukkan beliau ke tempat kakeknya, Abdul Muthalib. Maka Abdul Muthalib memeluknya dan ia sangat sayang kepadanya. Lalu ia berkata, “Sesungguhnya anakku (cucuku) ini mempunyai kedudukan yang sangat tinggi, maka beruntunglah orang yang menghormati dan memulia kannya.”\n\nBeliau, yang enggan mengadu, tidak pernah mengadu lapar dan haus di waktu kanak-kanak. Sering kali beliau pergi di waktu pagi lalu beliau minum (sebagai pengganti makan) air zamzam, sehingga membuatnya kenyang dan segar. Ketika kematian menjemput kakeknya, Abdul Muthalib, pamannya, saudara kandung ayahnya, Abu Thalib, menanggungnya, dengan memeliharanya.\n\nIa melaksanakan penanggungan itu dengan kemauan keras dan penuh semangat. Abu Thalib mendahulukan beliau dibandingkan dirinya dan anak-anaknya, dan ia juga mendidiknya.\n\nSaat beliau mencapai umur dua belas tahun, pamannya membawanya pergi ke negeri Syam. Pendeta Buhaira mengenalnya karena sifat kenabian yang ada pada diri beliau. Dan ia berkata, “Aku yakin, beliau adalah pemimpin seluruh alam, utusan Allah, dan Baginda Nabi-Nya. Pohon dan batu sujud kepadanya, padahal keduanya tidak sujud kecuali kepada Baginda Nabi yang selalu kembali kepada Allah. Sesungguhnya kami mendapati sifatnya di dalam kitab samawi yang terdahulu.” Di antara kedua bahunya terdapat cap kenabian yang telah diratai oleh cahaya.\n\nPendeta itu menyuruh pamannya untuk mengembalikannya ke Makkah, karena mengkhawatirkan beliau dari perlakuan para pemeluk agama Yahudi. Maka Abu Thalib membawa pulang beliau dari Syam yang suci tidak melalui Bashrah.",
+            "after": "Ketika beliau mencapai usia empat tahun, ibunya berangkat dengannya ke Madinah. Kemudian ia kembali lalu wafat di Abwa’ atau Syi‘bul Hajun. Lalu beliau dibawa oleh pengasuhnya, Ummu Aiman Al-Habasyiah, yang nantinya beliau nikahkan dengan Zaid bin Haritsah, maula (bekas budak) beliau.\n\nUmmu Aiman memasukkan beliau ke tempat kakeknya, Abdul Muthalib. Maka Abdul Muthalib memeluknya dan ia sangat sayang kepadanya. Lalu ia berkata, “Sesungguhnya anakku (cucuku) ini mempunyai kedudukan yang sangat tinggi, maka beruntunglah orang yang menghormati dan memulia kannya.”\n\nBeliau, yang enggan mengadu, tidak pernah mengadu lapar dan haus di waktu kanak-kanak. Sering kali beliau pergi di waktu pagi lalu beliau minum (sebagai pengganti makan) air zamzam, sehingga membuatnya kenyang dan segar. Ketika kematian menjemput kakeknya, Abdul Muthalib, pamannya, saudara kandung ayahnya, Abu Thalib, menanggungnya, dengan memeliharanya.\n\nIa melaksanakan penanggungan itu dengan kemauan keras dan penuh semangat. Abu Thalib mendahulukan beliau dibandingkan dirinya dan anak-anaknya, dan ia juga mendidiknya.\n\nSaat beliau mencapai umur dua belas tahun, pamannya membawanya pergi ke negeri Syam. Pendeta Buhaira mengenalnya karena sifat kenabian yang ada pada diri beliau. Dan ia berkata, “Aku yakin, beliau adalah pemimpin seluruh alam, utusan Allah, dan Baginda Nabi-Nya. Pohon dan batu sujud kepadanya, padahal keduanya tidak sujud kecuali kepada Baginda Nabi yang selalu kembali kepada Allah. Sesungguhnya kami mendapati sifatnya di dalam kitab samawi yang terdahulu.” Di antara kedua bahunya terdapat cap kenabian yang telah diratai oleh cahaya.\n\nPendeta itu menyuruh pamannya untuk mengembalikannya ke Makkah, karena mengkhawatirkan beliau dari perlakuan para pemeluk agama Yahudi. Maka Abu Thalib membawa pulang beliau dari Syam yang suci tidak melalui Bashrah."
+          },
+          {
+            "sectionId": "barzanji-11",
+            "entry": 1,
+            "field": "idTranslation",
+            "before": "Ketika mencapai usia dua puluh lima tahun, beliau berpergian ke Bashrah untuk memperdagangkan barang-barang Khadijah, seorang wanita yang tertutup (karena selalu di rumah). Beliau ditemani budak laki-laki Khadijah, Maisarah, untuk membantu beliau. Dalam perjalanan, beliau singgah di bawah pohon di depan biara Nastura, seorang pendeta Nasrani.\n\nPendeta itu mengenalnya karena bayangan pohon condong kepadanya dan melindunginya. Sang pendeta berkata, “Tidaklah singgah di pohon ini kecuali seorang nabi yang mempunyai sifat yang bersih dan seorang rasul (utusan) yang telah dikhususkan dan diberi keutamaan oleh Allah Ta’.ala.”\n\nKemudian pendeta itu berkata kepada Maisarah, “Apakah pada kedua matanya terdapat tanda kemerah-merahan yang menunjukkan tanda yang tersembunyi (samar)?” Maisarah menjawab, “Ya.” Maka benarlah apa yang diduga dan dimaksudkan oleh pendeta itu tentang beliau. Pendeta itu lalu berkata kepada Maisarah, “Janganlah kamu berpisah darinya, dan bersamanyalah kamu dengan niat yang benar dan maksud yang baik, karena ia termasuk orang yang dimuliakan dan dipilih oleh Allah Ta.ala dengan kenabian!”\n\nKemudian beliau pun kembali ke Makkah. Khadijah, yang sedang bersama perempua-perempuan lain di dalam kamar, melihatnya datang. Dua malaikat telah menaungi kepalanya yang mulia dari teriknya matahari. Maisarah memberitahukan kepada Khadijah bahwa ia pun melihat hal itu dalam seluruh perjalanannya.\n\nIa juga memberitahukan apa yang dikatakan oleh pendeta itu dan pesan yang disampaikannya. Allah melipatgandakan keuntungan dalam perdagangan itu dan mengembangkannya.\n\nJelaslah bagi Khadijah mengenai apa yang telah dilihat dan didengarnya bahwa beliau adalah utusan Allah Ta‘ala kepada manusia, yang telah ditentukan oleh Allah Ta‘ala dekat kepada-Nya dan dipilihNya. Maka Khadijah meminangnya untuk dirinya agar ia dapat menghirup harum-haruman yang menyegarkan dari keimanan kepadanya.\n\nLalu beliau memberitahukan kepada pamanpamannya mengenai apa yang disampaikan oleh wanita yang baik dan taqwa itu. Mereka senang kepada Khadijah karena keutamaan, agama, kecantikan, harta benda, kebangsawanan, dan asal keturunannya. Masing-masing orang dari kaum itu menginginkannya.\n\nAbu Thalib meminang dan me mujinya setelah memuji Allah dengan pujian yang tinggi. Dan ia mengatakan, “Dia (Muhammad), demi Allah, mempunyai berita yang besar yang perjalanannya itu terpuji.”\n\nLalu ayah Khadijah mengawinkan dengan beliau. Tapi ada yang mengatakan pamannya, ada pula yang mengatakan saudaranya. Kebahagiaannya yang azali telah ditentukan. Dan ia melahirkan semua putra-putri Baginda Nabi ﷺ, kecuali putra beliau yang beliau namakan Ibrahim.",
+            "after": "Ketika mencapai usia dua puluh lima tahun, beliau berpergian ke Bashrah untuk memperdagangkan barang-barang Khadijah, seorang wanita yang tertutup (karena selalu di rumah). Beliau ditemani budak laki-laki Khadijah, Maisarah, untuk membantu beliau. Dalam perjalanan, beliau singgah di bawah pohon di depan biara Nastura, seorang pendeta Nasrani.\n\nPendeta itu mengenalnya karena bayangan pohon condong kepadanya dan melindunginya. Sang pendeta berkata, “Tidaklah singgah di pohon ini kecuali seorang nabi yang mempunyai sifat yang bersih dan seorang rasul (utusan) yang telah dikhususkan dan diberi keutamaan oleh Allah Ta’.ala.”\n\nKemudian pendeta itu berkata kepada Maisarah, “Apakah pada kedua matanya terdapat tanda kemerah-merahan yang menunjukkan tanda yang tersembunyi (samar)?” Maisarah menjawab, “Ya.” Maka benarlah apa yang diduga dan dimaksudkan oleh pendeta itu tentang beliau. Pendeta itu lalu berkata kepada Maisarah, “Janganlah kamu berpisah darinya, dan bersamanyalah kamu dengan niat yang benar dan maksud yang baik, karena ia termasuk orang yang dimuliakan dan dipilih oleh Allah Ta.ala dengan kenabian!”\n\nKemudian beliau pun kembali ke Makkah. Khadijah, yang sedang bersama perempua-perempuan lain di dalam kamar, melihatnya datang. Dua malaikat telah menaungi kepalanya yang mulia dari teriknya matahari. Maisarah memberitahukan kepada Khadijah bahwa ia pun melihat hal itu dalam seluruh perjalanannya.\n\nIa juga memberitahukan apa yang dikatakan oleh pendeta itu dan pesan yang disampaikannya. Allah melipatgandakan keuntungan dalam perdagangan itu dan mengembangkannya.\n\nJelaslah bagi Khadijah mengenai apa yang telah dilihat dan didengarnya bahwa beliau adalah utusan Allah Ta‘ala kepada manusia, yang telah ditentukan oleh Allah Ta‘ala dekat kepada-Nya dan dipilih-Nya. Maka Khadijah meminangnya untuk dirinya agar ia dapat menghirup harum-haruman yang menyegarkan dari keimanan kepadanya.\n\nLalu beliau memberitahukan kepada pamanpamannya mengenai apa yang disampaikan oleh wanita yang baik dan taqwa itu. Mereka senang kepada Khadijah karena keutamaan, agama, kecantikan, harta benda, kebangsawanan, dan asal keturunannya. Masing-masing orang dari kaum itu menginginkannya.\n\nAbu Thalib meminang dan me mujinya setelah memuji Allah dengan pujian yang tinggi. Dan ia mengatakan, “Dia (Muhammad), demi Allah, mempunyai berita yang besar yang perjalanannya itu terpuji.”\n\nLalu ayah Khadijah mengawinkan dengan beliau. Tapi ada yang mengatakan pamannya, ada pula yang mengatakan saudaranya. Kebahagiaannya yang azali telah ditentukan. Dan ia melahirkan semua putra-putri Baginda Nabi ﷺ, kecuali putra beliau yang beliau namakan Ibrahim."
+          },
+          {
+            "sectionId": "barzanji-14",
+            "entry": 1,
+            "field": "idTranslation",
+            "before": "Orang yang pertama beriman kepadanya dari kalangan laki-laki dewasa adalah Abu Bakar, teman di dalam gua dan orang yang membenarkannya. Dari kalangan remaja adalah Ali. Dari kalangan wanita adalah Khadijah, yang telah diteguhkan dan dijaga hatinya oleh Allah. Dari kalangan bekas budak adalah Zaid bin Haritsah.\n\nDan dari kalangan hamba sahaya adalah Bilal, yang disiksa Umayah karena ia beriman kepada Allah. Dan tuannya yang kemudian, yaitu Abu Bakar Ash-Shiddiq, memberinya kenikmatan berupa kebebasan. Kemudian masuk Islam pulalah Utsman, Sa‘d, Sa‘id, Thalhah, Ibnu Auf (Abdurrahman), dan putra bibinya, Shafiyah.\n\nDan orang lain yang diberi minum oleh AshShiddiq yang seperti jernihnya khamr pembenaran. Ibadah beliau dan para sahabatnya terus berlangsung tersembunyi. Sampai diturunkan kepada beliau Fashda‘ bima tu’mar (Maka sampaikanlah olehmu secara terang-terangan apa yang diperintahkan kepadamu).\n\nOleh karena itu, beliau terangterangan menyeru makhluk kepada Allah. Dan kaumnya tidak menjauhinya sehingga beliau mencela berhala mereka dan beliau memerintahkan untuk menolak selain Tuhan, Yang Maha Esa.\n\nMaka mereka berani memusuhi dan menyakiti beliau. Beratlah cobaan atas muslimin, sehingga mereka pada tahun kelima (dari kenabian) hijrah ke Najasyiyah (Ethiopia). Namun pamannya, Abu Thalib, sangat menyayanginya. Maka masing-masing orang dari kaum itu takut dan menjaganya.\n\nDiwajibkan atasnya melakukan ibadah di sebagian waktu malam. Kemudian dinasakh dengan firman-Nya (yang artinya), “Maka bacalah apa yang mudah (bagimu) dari Al-Qur’an dan dirikanlah shalat.” Dan difardhukan atasnya dua rakaat di pagi hari dan dua rakaat di sore hari.\n\nKemudian dinasakh dengan diwajibkannya shalat lima waktu pada malam Isranya.\n\nAbu Thalib meninggal dunia pada pertengahan bulan Syawwal tahun kesepuluh dari kenabian. Karena kematiannya itu, makin besarlah musibah itu baginya. Tiga hari kemudian Khadijah menyusulnya, maka sangat kuatlah cobaan atas kaum muslimin, seperti kencangnya ikat pinggang.\n\nSuku Quraisy menimpakan kepada beliau setiap hal yang menyakitkan. Lalu beliau pergi ke Thaif, mengajak Tsaqif (Bani Tsaqif), namun mereka tidak memenuhinya dengan baik. Mereka memanas-manasi orang-orang bodoh dan hamba sahaya sehingga mereka memakinya dengan kata-kata kotor.\n\nJuga melemparinya dengan batu, sehingga darah menetes hingga melumuri kedua sandalnya.\n\nKemudian beliau kembali ke Makkah dengan sedih, lalu malaikat penjaga gunung meminta kepadanya untuk mengizinkannya menghancurkan penghuninya yang fanatik. Namun beliau bersabda, “Sesungguhnya aku berharap agar Allah mengeluarkan dari tulang punggung mereka orang-orang yang mengurusi agamaNya.”",
+            "after": "Orang yang pertama beriman kepadanya dari kalangan laki-laki dewasa adalah Abu Bakar, teman di dalam gua dan orang yang membenarkannya. Dari kalangan remaja adalah Ali. Dari kalangan wanita adalah Khadijah, yang telah diteguhkan dan dijaga hatinya oleh Allah. Dari kalangan bekas budak adalah Zaid bin Haritsah.\n\nDan dari kalangan hamba sahaya adalah Bilal, yang disiksa Umayah karena ia beriman kepada Allah. Dan tuannya yang kemudian, yaitu Abu Bakar Ash-Shiddiq, memberinya kenikmatan berupa kebebasan. Kemudian masuk Islam pulalah Utsman, Sa‘d, Sa‘id, Thalhah, Ibnu Auf (Abdurrahman), dan putra bibinya, Shafiyah.\n\nDan orang lain yang diberi minum oleh Ash-Shiddiq yang seperti jernihnya khamr pembenaran. Ibadah beliau dan para sahabatnya terus berlangsung tersembunyi. Sampai diturunkan kepada beliau Fashda‘ bima tu’mar (Maka sampaikanlah olehmu secara terang-terangan apa yang diperintahkan kepadamu).\n\nOleh karena itu, beliau terangterangan menyeru makhluk kepada Allah. Dan kaumnya tidak menjauhinya sehingga beliau mencela berhala mereka dan beliau memerintahkan untuk menolak selain Tuhan, Yang Maha Esa.\n\nMaka mereka berani memusuhi dan menyakiti beliau. Beratlah cobaan atas muslimin, sehingga mereka pada tahun kelima (dari kenabian) hijrah ke Najasyiyah (Ethiopia). Namun pamannya, Abu Thalib, sangat menyayanginya. Maka masing-masing orang dari kaum itu takut dan menjaganya.\n\nDiwajibkan atasnya melakukan ibadah di sebagian waktu malam. Kemudian dinasakh dengan firman-Nya (yang artinya), “Maka bacalah apa yang mudah (bagimu) dari Al-Qur’an dan dirikanlah shalat.” Dan difardhukan atasnya dua rakaat di pagi hari dan dua rakaat di sore hari.\n\nKemudian dinasakh dengan diwajibkannya shalat lima waktu pada malam Isranya.\n\nAbu Thalib meninggal dunia pada pertengahan bulan Syawwal tahun kesepuluh dari kenabian. Karena kematiannya itu, makin besarlah musibah itu baginya. Tiga hari kemudian Khadijah menyusulnya, maka sangat kuatlah cobaan atas kaum muslimin, seperti kencangnya ikat pinggang.\n\nSuku Quraisy menimpakan kepada beliau setiap hal yang menyakitkan. Lalu beliau pergi ke Thaif, mengajak Tsaqif (Bani Tsaqif), namun mereka tidak memenuhinya dengan baik. Mereka memanas-manasi orang-orang bodoh dan hamba sahaya sehingga mereka memakinya dengan kata-kata kotor.\n\nJuga melemparinya dengan batu, sehingga darah menetes hingga melumuri kedua sandalnya.\n\nKemudian beliau kembali ke Makkah dengan sedih, lalu malaikat penjaga gunung meminta kepadanya untuk mengizinkannya menghancurkan penghuninya yang fanatik. Namun beliau bersabda, “Sesungguhnya aku berharap agar Allah mengeluarkan dari tulang punggung mereka orang-orang yang mengurusi agama-Nya.”"
+          },
+          {
+            "sectionId": "barzanji-16",
+            "entry": 1,
+            "field": "idTranslation",
+            "before": "Kemudian pada musim haji beliau sampaikan kepada kabilah-kabilah bahwa beliau adalah Baginda Rasulullah, utusan Allah. Lalu berimanlah enam orang dari golongan Anshar yang Allah khususkan mereka dengan keridhaan-Nya. Pada tahun berikutnya, dua belas orang laki-laki di antara mereka berhaji dan berbai‘at dengan bai‘at yang sebenarnya.\n\nKemudian mereka pulang. Maka Islam muncul di Madinah, yang menjadi tempat berlindung dan tempat menetapnya. Pada tahun ketiga, datanglah tujuh puluh tiga atau tujuh puluh lima pria dan dua orang wanita dari Kabilah Aus dan Khazraj. Lalu mereka berbai‘at kepadanya dan beliau mengangkat dua belas orang sebagai kepala.\n\nMaka orang yang beragama Islam dari Makkah hijrah kepada mereka. Mereka meninggalkan tanah air karena menginginkan apa yang dijanjikan bagi orang yang meninggalkan kekafiran dan menjauhinya.\n\nSuku Quraisy takut beliau segera menyusul sahabat-sahabatnya. Maka mereka berunding untuk membunuhnya, namun Allah memelihara dan menyelamatkannya dari tipu daya mereka. Lalu beliau diizinkan untuk berhijrah. Orangorang musyrik mengintainya agar mereka dapat menempatkan beliau ke lahan kematian menurut anggapan mereka.\n\nLalu beliau keluar dan menaburkan debu di atas kepala mereka. Beliau menuju ke Gua Tsaur dan Abu Bakar AshShiddiq beruntung dapat menyertai beliau. Mereka berdua tinggal di dalamnya selama tiga hari, dan burung-burung merpati dan laba-laba menjaganya. Kemudian keduanya keluar pada malam Senin.\n\nBeliau naik sebaik-baiknya kendaraan (unta). Suraqah mengejarnya, lalu beliau berdo’a dan memohon kepada Allah. Maka kaki-kaki binatang yang dinaiki Suraqah itu masuk ke dalam tanah yang keras dan kuat. Dan Suraqah memohon ampun kepada beliau, maka beliau pun mengampuni.",
+            "after": "Kemudian pada musim haji beliau sampaikan kepada kabilah-kabilah bahwa beliau adalah Baginda Rasulullah, utusan Allah. Lalu berimanlah enam orang dari golongan Anshar yang Allah khususkan mereka dengan keridhaan-Nya. Pada tahun berikutnya, dua belas orang laki-laki di antara mereka berhaji dan berbai‘at dengan bai‘at yang sebenarnya.\n\nKemudian mereka pulang. Maka Islam muncul di Madinah, yang menjadi tempat berlindung dan tempat menetapnya. Pada tahun ketiga, datanglah tujuh puluh tiga atau tujuh puluh lima pria dan dua orang wanita dari Kabilah Aus dan Khazraj. Lalu mereka berbai‘at kepadanya dan beliau mengangkat dua belas orang sebagai kepala.\n\nMaka orang yang beragama Islam dari Makkah hijrah kepada mereka. Mereka meninggalkan tanah air karena menginginkan apa yang dijanjikan bagi orang yang meninggalkan kekafiran dan menjauhinya.\n\nSuku Quraisy takut beliau segera menyusul sahabat-sahabatnya. Maka mereka berunding untuk membunuhnya, namun Allah memelihara dan menyelamatkannya dari tipu daya mereka. Lalu beliau diizinkan untuk berhijrah. Orangorang musyrik mengintainya agar mereka dapat menempatkan beliau ke lahan kematian menurut anggapan mereka.\n\nLalu beliau keluar dan menaburkan debu di atas kepala mereka. Beliau menuju ke Gua Tsaur dan Abu Bakar Ash-Shiddiq beruntung dapat menyertai beliau. Mereka berdua tinggal di dalamnya selama tiga hari, dan burung-burung merpati dan laba-laba menjaganya. Kemudian keduanya keluar pada malam Senin.\n\nBeliau naik sebaik-baiknya kendaraan (unta). Suraqah mengejarnya, lalu beliau berdo’a dan memohon kepada Allah. Maka kaki-kaki binatang yang dinaiki Suraqah itu masuk ke dalam tanah yang keras dan kuat. Dan Suraqah memohon ampun kepada beliau, maka beliau pun mengampuni."
+          }
+        ]
+      }
+    ]
+  },
+  "burdah": {
+    "titleArabic": "قصيدة البردة",
+    "authorArabic": "محمد بن سعيد البوصيري",
+    "region": "Mesir",
+    "biography": "Imam al-Bushiri adalah penyair Mesir abad ke-13 yang dikenal melalui syair pujian kepada Baginda Nabi.",
+    "history": "Kasidah ini dikenal dengan judul Al-Kawakib ad-Durriyyah fi Madh Khair al-Bariyyah. Edisi PTV menyajikan sepuluh bab di antara tawassul dan do’a penutup.",
+    "genre": "qasidah",
+    "revisions": [
+      {
+        "commit": "96ca325464454be3350c9201c44cf40da9775815",
+        "summary": "Terjemahan lengkap dan pembaca lima kitab."
+      },
+      {
+        "commit": "968984abe639ee318b7da55d6054107f0b25adc8",
+        "summary": "Penyesuaian kredit penyunting edisi."
+      },
+      {
+        "version": "1.1.0",
+        "summary": "Metadata kitab, panduan pembacaan, dan pemeriksaan teks.",
+        "changes": [
+          {
+            "sectionId": "burdah-03",
+            "entry": 10,
+            "field": "idTranslation",
+            "before": "Beliau mengajak menuju keridhaan Allah ta’ala. Siapa saja yang berpegang teguh padanya, ia seperti berpegang pada tali tali yang pasti takkan putus.",
+            "after": "Beliau mengajak menuju keridhaan Allah ta’ala. Siapa saja yang berpegang teguh padanya, ia seperti berpegang pada tali-tali yang pasti takkan putus."
+          },
+          {
+            "sectionId": "burdah-05",
+            "entry": 8,
+            "field": "idTranslation",
+            "before": "Mereka berprasangka merpati takkan berputar sekitar gua. Laba laba takkan bersarang di mulut gua jika sebaik-baik makhluk di dalamnya.",
+            "after": "Mereka berprasangka merpati takkan berputar sekitar gua. Laba-laba takkan bersarang di mulut gua jika sebaik-baik makhluk di dalamnya."
+          },
+          {
+            "sectionId": "burdah-05",
+            "entry": 9,
+            "field": "idTranslation",
+            "before": "Cukuplah perlindungan Allah, tidak butuh lagi. Pada baju berlapis besi dan benteng benteng yang tinggi.",
+            "after": "Cukuplah perlindungan Allah, tidak butuh lagi. Pada baju berlapis besi dan benteng-benteng yang tinggi."
+          },
+          {
+            "sectionId": "burdah-06",
+            "entry": 17,
+            "field": "idTranslation",
+            "before": "Jangan heran pada pendengki yang berusaha mengingkari. Pura pura bodoh diri padahal ia cerdas dan memahami.",
+            "after": "Jangan heran pada pendengki yang berusaha mengingkari. Pura-pura bodoh diri padahal ia cerdas dan memahami."
+          }
+        ]
+      }
+    ]
+  },
+  "adhiyaul-lami": {
+    "titleArabic": "الضياء اللامع بذكر مولد النبي الشافع",
+    "authorArabic": "عمر بن محمد بن سالم بن حفيظ",
+    "region": "Tarim, Yaman",
+    "biography": "Habib Umar bin Hafidz adalah ulama Hadramaut dan pendiri Dar al-Musthafa di Tarim.",
+    "history": "Maulid kontemporer ini mengisahkan perjalanan hidup Baginda Nabi melalui syair, diselingi shalawat dan diakhiri do’a.",
+    "genre": "maulid",
+    "revisions": [
+      {
+        "commit": "96ca325464454be3350c9201c44cf40da9775815",
+        "summary": "Terjemahan lengkap dan pembaca lima kitab."
+      },
+      {
+        "commit": "968984abe639ee318b7da55d6054107f0b25adc8",
+        "summary": "Penyesuaian kredit penyunting edisi."
+      },
+      {
+        "version": "1.1.0",
+        "summary": "Metadata kitab, panduan pembacaan, dan pemeriksaan teks.",
+        "changes": []
+      }
+    ]
+  }
+}

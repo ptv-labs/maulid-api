@@ -10,7 +10,7 @@ PTV Labs publishes five books with 92 sections and 747 entries, including headin
 | [Qasidah Burdah](reader/burdah/index.html) | burdah | 12 | 202 |
 | [Adhiya’ul Lami’](reader/adhiya/index.html) | adhiyaul-lami | 12 | 180 |
 
-[Download v1.0.0 JSON](https://github.com/ptv-labs/maulid-api/releases/download/v1.0.0/maulid-json-v1.0.0.zip) · [Download offline reader](https://github.com/ptv-labs/maulid-api/releases/download/v1.0.0/maulid-reader-v1.0.0.zip)
+[Download v1.1.0 JSON](https://github.com/ptv-labs/maulid-api/releases/download/v1.1.0/maulid-json-v1.1.0.zip) · [Download offline reader](https://github.com/ptv-labs/maulid-api/releases/download/v1.1.0/maulid-reader-v1.1.0.zip)
 
 Extract the reader archive and open reader/index.html. Keep the folders together for navigation.
 
@@ -60,7 +60,46 @@ for (const entry of (await response.json()).results) {
 }
 ```
 
-The API also accepts .json suffixes. Unknown resources return 404 and unsupported methods 405. Run `npm run build` to regenerate dist/v1 from data/books.json. Restart the server after edits. To rebuild the standalone reader use `python3 reader/render.py` with Python 3.10+.
+Add `arabic=plain` to a GET book, section, entry, plan or search request for Arabic without vowel marks and elongation strokes. The default `arabic=original` preserves the source. Example: `/v1/books/maulid-diba/sections/17/entries/2?arabic=plain`.
+
+Search defaults to `match=smart`. For Latin queries with at least four folded letters this also matches selected spelling variants, including doubled letters, sy/sh, q/k, and o/a. It can produce extra matches. Use `match=exact` for normalized substring matching without phonetic expansion. Try `/v1/search?q=yaa+nabii+salaam&lang=latin`.
+
+The API also accepts .json suffixes. Unknown resources return 404 and unsupported methods 405. Run `npm run build` to regenerate dist/v1 from data/books.json. Restart the server after edits. To rebuild the standalone reader run `npm run build` followed by `python3 reader/render.py` with Python 3.10+.
+
+## Reading plans
+
+These GET paths are relative to `/v1/books/{id}`. Static files use the same path with a `.json` suffix. Existing full book responses retain their original shape.
+
+| Path | Content |
+| --- | --- |
+| `/metadata` | Arabic title and author, region, short biography, historical context, genre, counts and availability of qiyam |
+| `/readings/full` | Entire book, including opening Tawassul |
+| `/readings/short` | Tawassul, first body section, qiyam and closing prayer. Burdah uses chapter III in place of qiyam |
+| `/readings/mahalul-qiyam` | Standing section only. Burdah returns an empty sections array |
+| `/readings/doa` | Closing prayer only |
+| `/readings/without-tawassul` | All sections except the opening |
+| `/quality` | Checked entry count and review flags with section ID and one-based entry number |
+| `/revisions` | Selected Git commits and versioned editorial changes with before and after text |
+
+Plans contain `bookId`, `mode` and `sections`. The original section numbers remain unchanged. For each entry, read `section.cues[i]` or the entry endpoint's `cue`. The suggested roles are leader for narrative, congregation for responses and qiyam, and heading for titles. The standing flag follows the section type. These are PTV editorial defaults. Local practice may differ. The short plan is a selection, not a separate historical edition.
+
+`repeat` counts the entire line, including its first reading. Headings have zero. The default for a reading is one. When `repeatPhrase` is present, only its text takes the stated total count. Read the surrounding text once. A non-Arabic language filter omits the Arabic phrase cue.
+
+### Personal Tawassul
+
+POST JSON to `/v1/books/{id}/readings/custom` to replace the opening for one response. The server does not write it to disk. Avoid sending private names to an untrusted host. For local-only composition use the [SDK](sdk/README.md) or offline reader. User input is plain text. Do not insert it as HTML.
+
+```sh
+curl http://127.0.0.1:3000/v1/books/maulid-diba/readings/custom \
+  -H 'Content-Type: application/json' \
+  -d '{"mode":"short","tawassul":[{"arabic":"بِسْمِ اللهِ","latin":"Bismillāh","translation":"Dengan nama Allah."}]}'
+```
+
+Use `full` (default) or `short`. Supply 1–50 entries with Arabic and Indonesian text. Latin is optional. Each field accepts at most 4,000 UTF-16 code units. The HTTP body limit is 64 KiB. Invalid input, oversized bodies and unsupported media types return 400, 413 and 415 respectively. The replacement retains position 1 and uses ID `custom-tawassul`.
+
+### Text quality and editorial history
+
+Run `npm run audit:text` to check the catalog and print warnings. Missing required lines, invalid characters, detached marks outside known editorial cases and misaligned arrays fail the build. Possible doubled words, word boundaries, unusual vowel combinations, detached marks and missing Latin text are review flags. An automated flag is not a ruling on the correct reading. A null Latin heading is preserved. Arabic text remains unchanged in 1.1.0. Profiles in `data/profiles.json` are short editorial introductions, with Arabic names based on the opening headings and Tawassul. Add a revision record when editing a text. The first recorded public edition is linked by commit and the detailed wording log begins in 1.1.0.
 
 ## Reading the data
 
@@ -80,6 +119,6 @@ Run `npm run lint`, `npm test` and `npm run build`. For unpublished editions pro
 
 Nomor bacaan dan entri dimulai dari 1, termasuk judul dan jawaban jemaah. Gunakan `/v1/search?q=rindu&lang=id` untuk mencari terjemahan, atau `lang=ar` untuk mencari teks Arab tanpa harakat. Pencarian memerlukan server HTTP.
 
-Buka reader/index.html untuk membaca tanpa internet. Pilih bacaan melalui daftar di atas. Tombol Latin mengatur transliterasi. Tombol Arti menampilkan terjemahan Indonesia. A− dan A+ mengatur ukuran huruf Arab. Lisensi MIT hanya berlaku untuk kode.
+Buka menu **Atur bacaan & tawassul** untuk memilih susunan, melihat panduan, menampilkan Arab tanpa harakat, atau mengubah tawassul sementara. Buka reader/index.html untuk membaca tanpa internet. Pilih bacaan melalui daftar di atas. Tombol Latin mengatur transliterasi. Tombol Arti menampilkan terjemahan Indonesia. A− dan A+ mengatur ukuran huruf Arab. Lisensi MIT hanya berlaku untuk kode.
 
 Penyunting edisi PTV Labs · Muhammad Zidnal Falah

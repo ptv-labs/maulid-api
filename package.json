@@ -1,13 +1,14 @@
 {
   "name": "maulid-api",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Serve five PTV Labs maulid editions over HTTP or export static JSON.",
   "scripts": {
     "test": "node --test test/*.ts",
-    "build": "node src/build.ts",
+    "build": "node src/build.ts && npm run build --prefix sdk",
     "start": "npm run build && node src/server.ts",
-    "lint": "biome lint src test && tsc --noEmit",
-    "preview": "node src/preview.ts"
+    "lint": "biome lint src test sdk/src && tsc --noEmit && tsc --noEmit -p sdk/tsconfig.json",
+    "preview": "node src/preview.ts",
+    "audit:text": "node src/audit.ts"
   },
   "keywords": [],
   "author": "",

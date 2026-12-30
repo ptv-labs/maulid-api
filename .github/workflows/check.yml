@@ -14,3 +14,4 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
+      - run: python3 reader/render.py && git diff --exit-code -- reader

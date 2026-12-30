@@ -5,6 +5,19 @@ import os
 from pathlib import Path
 
 STYLE = """
+#settings{margin:14px 6%;padding:12px 15px;border:1px solid #d6cfb9;border-radius:14px;background:#fffdf7}
+#settings #find{box-sizing:border-box;width:100%;height:46px;border:1px solid #bfcabe;border-radius:10px;padding:8px;font:inherit}
+#matches button{display:block;width:100%;text-align:left}
+article{scroll-margin-top:145px}
+summary{cursor:pointer;font-weight:600;line-height:2}
+#settings label{display:block;margin-top:10px}
+#settings button{padding:8px 12px;margin:5px 0}
+#settings input{width:18px;height:18px;vertical-align:middle;accent-color:#15584a}
+#settings fieldset{min-width:0;margin:12px 0;border:1px solid #d6cfb9;border-radius:10px}
+#settings textarea{width:100%;box-sizing:border-box;display:block;font:inherit;padding:8px;border-radius:8px;border:1px solid #bfcabe}
+.cue{display:none}.guided .cue{display:block;font-size:13px;color:#865319}
+#warning{color:#9d2a10}
+
 #cek summary{cursor:pointer;padding:10px 0;font-weight:600}
 #cek{padding:24px 6%}#cek textarea{display:block;box-sizing:border-box;width:100%;margin:12px 0;font:inherit}
 #cek output{display:block;padding:10px 0}
@@ -30,14 +43,17 @@ addEventListener('hashchange',openCheck);openCheck();
 let size=29;
 function resizeAr(d){size=Math.max(23,Math.min(44,size+d));document.body.style.setProperty('--arab',size+'px')}
 function togglePart(b,c){b.setAttribute('aria-pressed',!document.body.classList.toggle(c))}
-const sections=[...document.querySelectorAll('section')],menu=document.querySelector('select');
-function sync(){let i=Math.max(0,sections.findLastIndex(s=>s.getBoundingClientRect().top<=145));menu.selectedIndex=i;document.querySelector('progress').value=i+1}
-addEventListener('scroll',sync,{passive:true});sync()
 """
+SCRIPT += Path('sdk/dist/reading.js').read_text().replace("export ", "") + "\n" + Path("reader/controls.js").read_text()
 ROUTES = {"maulid-diba":"index.html","simthuddurar":"simtud/index.html","barzanji":"barzanji/index.html","burdah":"burdah/index.html","adhiyaul-lami":"adhiya/index.html"}
 
 def render(book, root, links):
     sections = book["sections"]
+    base=Path('dist/v1/books')/book['id']
+    profile=json.loads((base/'metadata.json').read_text())
+    plans={f.stem:json.loads(f.read_text())['sections'] for f in (base/'readings').glob('*.json')}
+    modes={'full':'Lengkap','short':'Ringkas','mahalul-qiyam':'Mahalul Qiyam','doa':'Do’a saja','without-tawassul':'Tanpa tawassul'}
+    options=''.join(f'<option value="{k}">{v}</option>' for k,v in modes.items() if plans[k])
     total = len(sections)
     title = e(book["title"])
     editor = e(book["source"]["credits"]["editionEditor"])
@@ -47,6 +63,20 @@ def render(book, root, links):
 <title>{title} · PTV Labs</title><style>{STYLE}
 header a{{display:inline-block;font-size:14px;margin:12px 8px 0 0;padding:6px 10px;border:1px solid #ffffff55}}
 </style><header><small>PTV LABS　✧　{status}</small><h1>{title}</h1>{e(book['author'])}<br>{links}</header>
+<details id="settings"><summary>Atur bacaan &amp; tawassul</summary>
+<label>Cari dalam kitab<input type="search" id="find" dir="auto" placeholder="Misalnya yaa nabii atau rindu"></label>
+<output id="matches" aria-live="polite"></output>
+<label>Susunan bacaan<select id="mode">{options}</select></label>
+<label><input type="checkbox" id="plain"> Arab tanpa harakat</label>
+<label><input type="checkbox" id="guide"> Panduan pembacaan</label>
+<p>Panduan dan versi ringkas mengikuti pilihan penyunting. Sesuaikan dengan kebiasaan majelis.</p>
+<details id="custom"><summary>Ubah tawassul</summary>
+<p>Perubahan hanya berlaku di halaman ini dan hilang saat dimuat ulang.</p>
+<main id="fields"></main><button id="add">Tambah bagian</button>
+<p id="warning" role="alert"></p><button id="apply" class="primary">Pakai tawassul ini</button>
+<button id="restore">Pulihkan bawaan</button></details>
+<details><summary>Tentang kitab</summary><p lang="ar" dir="rtl">{e(profile['titleArabic'])}</p>
+<p lang="ar" dir="rtl">{e(profile['authorArabic'])}</p><p>{e(profile['biography'])}</p><p>{e(profile['history'])}</p></details></details>
 <nav><select aria-label="Pilih bacaan" onchange="location.hash=this.value">"""]
     for i,s in enumerate(sections,1):
         parts.append(f'<option value="{s["id"]}">{i:02} · {e(s["title"].split(" (sisipan")[0])}</option>')
@@ -55,14 +85,20 @@ header a{{display:inline-block;font-size:14px;margin:12px 8px 0 0;padding:6px 10
     parts.append("""<button onclick="resizeAr(-3)" aria-label="Perkecil Arab">A−</button><button onclick="resizeAr(3)" aria-label="Perbesar Arab">A+</button></div>""")
     parts.append(f'<progress value=1 max={total}></progress></nav>')
     for i,s in enumerate(sections,1):
-        parts.append(f'<section id="{s["id"]}"><b>BACAAN {i:02} / {total}</b><h2>{e(s["title"])}</h2>')
+        included=" ".join(name for name,items in plans.items() if any(x['id']==s['id'] for x in items))
+        parts.append(f'<section data-modes="{included}" id="{s["id"]}"><b>BACAAN {i:02} / {total}</b><h2>{e(s["title"])}</h2>')
         if s.get("title_arabic"):
             parts.append(f'<p lang=ar dir=rtl>{e(s["title_arabic"])}</p>')
         translations = s["idTranslation"]
         if translations is not None and len(translations)!=len(s["bait"]):
             raise ValueError(s["id"])
         for j,(ar,latin) in enumerate(zip(s["bait"],s["latin"],strict=True)):
-            parts.append(f'<article><p lang=ar dir=rtl>{e(ar)}</p><p class=latin>{e(latin or "")}</p>')
+            cue=plans['full'][i-1]['cues'][j]
+            hint={'leader':'Pemimpin','heading':'Judul','congregation':'Jamaah'}[cue['recitation']]
+            if cue['standing']:hint+=' · Berdiri'
+            if cue['repeat']>1:hint+=f" · {cue['repeat']} kali"
+            if 'repeatPhrase' in cue:hint+=f" · Ulangi bagian bertanda × sebanyak {cue['repeatPhrase']['count']} kali"
+            parts.append(f'<article><span class="cue">{hint}</span><p lang=ar dir=rtl>{e(ar)}</p><p class=latin>{e(latin or "")}</p>')
             if translations:
                 parts.append(f'<p class=arti>{e(translations[j])}</p>')
             parts.append('</article>')
@@ -77,7 +113,10 @@ Harakat dan tanda baca diabaikan. Teks yang sama dapat muncul di banyak edisi. K
     parts.append(f'<footer id="kredit"><strong>{editor}</strong><br>Penyunting edisi PTV Labs</footer><script>{SCRIPT}</script></html>')
     path = root/ROUTES[book["id"]]
     path.parent.mkdir(exist_ok=True,parents=True)
-    path.write_text("\n".join(parts),encoding="utf8")
+    # Preserve authored spaces before line breaks without trailing whitespace in markup.
+    import re
+    html=re.sub(r" +(?=\n)", lambda m: "&#32;"*len(m[0]), "\n".join(parts))
+    path.write_text(html,encoding="utf8")
 
 root = Path("reader")
 books = json.loads(Path("data/books.json").read_text())
