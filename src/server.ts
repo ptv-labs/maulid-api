@@ -1,8 +1,11 @@
+import { router } from "./query.ts";
 import { readFileSync } from "node:fs";
 import { createServer } from "node:http";
 import { generate } from "./build.ts";
 export function api(files: Map<string, string>) {
+	const lookup = router(files);
 	return createServer((req, res) => {
+		res.setHeader("Access-Control-Allow-Origin", "*");
 		res.setHeader("Content-Type", "application/json; charset=utf-8");
 		if (req.method !== "GET" && req.method !== "HEAD") {
 			res
@@ -10,9 +13,8 @@ export function api(files: Map<string, string>) {
 				.end('{"error":"Method not allowed"}');
 			return;
 		}
-		const route = req.url?.split("?")[0] ?? "";
-		const body = files.get(route.endsWith(".json") ? route : `${route}.json`);
-		res.writeHead(body ? 200 : 404).end(body ?? '{"error":"Not found"}');
+		const [status, body] = lookup(req.url ?? "");
+		res.writeHead(status).end(body);
 	});
 }
 if (import.meta.main)

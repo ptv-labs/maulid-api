@@ -1,4 +1,5 @@
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { dirname } from "node:path";
 import { Ajv } from "ajv";
 
 const schema = JSON.parse(
@@ -26,6 +27,8 @@ export function generate(
 		author: string;
 		sections: {
 			id: string;
+			title: string;
+			kind: string;
 			bait: string[];
 			latin?: (string | null)[];
 			idTranslation?: string[];
@@ -65,7 +68,29 @@ export function generate(
 				}
 			}
 		}
-		files.set(`/v1/books/${book.id}.json`, JSON.stringify(book));
+		const root = `/v1/books/${book.id}`;
+		files.set(`${root}.json`, JSON.stringify(book));
+		const index = book.sections.map((section, i) => {
+			const number = i + 1;
+			const path = `${root}/sections/${number}`;
+			const { id, title, kind, bait, latin, idTranslation, role } = section;
+			files.set(`${path}.json`, JSON.stringify({ ...section, number }));
+			bait.forEach((arabic, j) => {
+				const entry = {
+					bookId: book.id,
+					sectionId: id,
+					sectionNumber: number,
+					number: j + 1,
+					role: role?.[j],
+					bait: arabic,
+					latin: latin?.[j],
+					idTranslation: idTranslation?.[j],
+				};
+				files.set(`${path}/entries/${j + 1}.json`, JSON.stringify(entry));
+			});
+			return { id, number, title, kind, entryCount: bait.length };
+		});
+		files.set(`${root}/sections.json`, JSON.stringify(index));
 	}
 	files.set(
 		"/v1/books.json",
@@ -75,9 +100,15 @@ export function generate(
 	);
 	return files;
 }
+export function writeFiles(root: string, files: Map<string, string>) {
+	for (const [path, json] of files) {
+		const target = root + path;
+		mkdirSync(dirname(target), { recursive: true });
+		writeFileSync(target, json);
+	}
+}
 if (import.meta.main) {
 	const files = generate(JSON.parse(readFileSync("data/books.json", "utf8")));
 	rmSync("dist/v1", { recursive: true, force: true });
-	mkdirSync("dist/v1/books", { recursive: true });
-	for (const [path, json] of files) writeFileSync(`dist${path}`, json);
+	writeFiles("dist", files);
 }

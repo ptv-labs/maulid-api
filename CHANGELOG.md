@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added section and entry routes with static JSON exports, language filters and paginated multilingual search.
+
 - Added Simthuddurar, Barzanji, Burdah and Adhiya’ul Lami’ with linked offline readers.
 - Included Indonesian translations for all five books with edition credits.
 

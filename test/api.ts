@@ -145,3 +145,90 @@ test("all five editions export aligned Arabic, Latin and Indonesian readings", a
 	}
 	assert.equal(count, 747);
 });
+
+test("all section and entry files use one-based positions and preserve original text", async () => {
+	const { readFileSync } = await import("node:fs");
+	const books = JSON.parse(readFileSync("data/books.json", "utf8"));
+	const files = generate(books);
+	for (const b of books) {
+		const root = `/v1/books/${b.id}/sections`;
+		const list = JSON.parse(files.get(`${root}.json`) ?? "null");
+		for (const [i, s] of b.sections.entries()) {
+			assert.equal(list[i].entryCount, s.bait.length);
+			const path = `${root}/${i + 1}`;
+			assert.deepEqual(JSON.parse(files.get(`${path}.json`) ?? "null"), {
+				...s,
+				number: i + 1,
+			});
+			for (const [j, ar] of s.bait.entries()) {
+				const row = JSON.parse(
+					files.get(`${path}/entries/${j + 1}.json`) ?? "null",
+				);
+				assert.equal(row.bait, ar);
+				assert.equal(row.latin, s.latin[j]);
+				assert.equal(row.idTranslation, s.idTranslation[j]);
+				assert.equal(row.sectionId, s.id);
+				assert.equal(row.number, j + 1);
+			}
+		}
+	}
+});
+test("HTTP text filters and Unicode search", async (t) => {
+	const { readFileSync } = await import("node:fs");
+	const files = generate(JSON.parse(readFileSync("data/books.json", "utf8")));
+	const server = api(files).listen(0, "127.0.0.1");
+	t.after(() => {
+		server.close();
+	});
+	await once(server, "listening");
+	const address = server.address();
+	assert(address && typeof address === "object");
+	const get = (path: string, method = "GET") =>
+		fetch(`http://127.0.0.1:${address.port}/v1/${path}`, { method });
+	const bookPath = "books/maulid-diba";
+	const entry = `${bookPath}/sections/17/entries/2`;
+	const ar = await (await get(`${entry}.json?lang=ar`)).json();
+	assert.ok(ar.bait.includes("يَ"));
+	assert.equal(ar.latin, undefined);
+	assert.equal(ar.idTranslation, undefined);
+	const latin = await (await get(`${bookPath}/sections/17?lang=latin`)).json();
+	assert.equal(latin.bait, undefined);
+	assert.match(latin.latin[1], /nabî/);
+	const id = await (await get(`${bookPath}?lang=id`)).json();
+	assert.equal(id.sections[0].bait, undefined);
+	assert.ok(id.sections[0].idTranslation.length);
+	const search = "search?q=يا+نبي+سلام&book=maulid-diba&lang=ar";
+	const hits = await (await get(search)).json();
+	assert.ok(hits.results.some((row: typeof ar) => row.bait === ar.bait));
+	assert.ok(
+		hits.results.every(
+			(row: typeof ar) => row.bookId === "maulid-diba" && !row.latin,
+		),
+	);
+	const first = await (await get("search?q=Baginda&lang=id")).json();
+	const second = await (
+		await get("search?q=baginda&lang=id&limit=1&offset=1")
+	).json();
+	assert.deepEqual(second.results, [first.results[1]]);
+	assert.ok(
+		(await (await get("search?q=ya+nabi&lang=latin")).json()).total > 0,
+	);
+	assert.equal((await (await get("search?q=zzzzqqqq")).json()).total, 0);
+	for (const path of [
+		"search",
+		"search?q=---",
+		"search?q=x&limit=101",
+		"search?q=x&offset=-1",
+		`${entry}?lang=fr`,
+	])
+		assert.equal((await get(path)).status, 400);
+	for (const path of [
+		`${bookPath}/sections/0`,
+		`${entry}999`,
+		"search?q=a&book=missing",
+	])
+		assert.equal((await get(path)).status, 404);
+	const head = await get(search, "HEAD");
+	assert.equal(head.status, 200);
+	assert.equal(await head.text(), "");
+});
