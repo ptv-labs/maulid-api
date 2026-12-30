@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Recorded the completed Indonesian translation review for all five books.
+
 - Added Simthuddurar, Barzanji, Burdah and Adhiya’ul Lami’ with linked offline readers.
 - Included Indonesian translations for all five books with review status and edition credits.
 

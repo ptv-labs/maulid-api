@@ -41,12 +41,13 @@ def render(book, root, links):
     total = len(sections)
     title = e(book["title"])
     editor = e(book["source"]["credits"]["editionEditor"])
+    review = '<br><span class="arti" style="font-size:14px">Terjemahan sudah ditashih</span>' if book["source"].get("translationStatus", "").startswith("All Indonesian translations reviewed") else ""
     status = "EDISI PTV" if book["source"]["reviewed"] else "PRATINJAU"
     parts = [f"""<!doctype html><html lang=id><meta charset=utf-8>
 <meta name=viewport content="width=device-width,initial-scale=1">
 <title>{title} · PTV Labs</title><style>{STYLE}
 header a{{display:inline-block;font-size:14px;margin:12px 8px 0 0;padding:6px 10px;border:1px solid #ffffff55}}
-</style><header><small>PTV LABS　✧　{status}</small><h1>{title}</h1>{e(book['author'])}<br><span style="font-size:14px;color:#ffdd96">Penyunting edisi PTV Labs · {editor}</span><br>{links}</header>
+</style><header><small>PTV LABS　✧　{status}</small><h1>{title}</h1>{e(book['author'])}<br><span style="font-size:14px;color:#ffdd96">Penyunting edisi PTV Labs · {editor}</span>{review}<br>{links}</header>
 <nav><select aria-label="Pilih bacaan" onchange="location.hash=this.value">"""]
     for i,s in enumerate(sections,1):
         parts.append(f'<option value="{s["id"]}">{i:02} · {e(s["title"].split(" (sisipan")[0])}</option>')
@@ -61,8 +62,6 @@ header a{{display:inline-block;font-size:14px;margin:12px 8px 0 0;padding:6px 10
         translations = s["idTranslation"]
         if translations is not None and len(translations)!=len(s["bait"]):
             raise ValueError(s["id"])
-        if i>1 and translations:
-            parts.append('<b class="arti draft">TERJEMAHAN DRAF</b>')
         for j,(ar,latin) in enumerate(zip(s["bait"],s["latin"],strict=True)):
             parts.append(f'<article><p lang=ar dir=rtl>{e(ar)}</p><p class=latin>{e(latin or "")}</p>')
             if translations:

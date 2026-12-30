@@ -1,6 +1,6 @@
 # Maulid API
 
-PTV Labs publishes five books with 92 sections and 747 entries, including headings and repeated responses. Use the offline reader, serve the generated JSON, or run the HTTP API. Indonesian translations after the opening Tawassul remain **drafts** pending review.
+PTV Labs publishes five books with 92 sections and 747 entries, including headings and repeated responses. Use the offline reader, serve the generated JSON, or run the HTTP API. Muhammad Zidnal Falah has reviewed the Indonesian translations of all five books.
 
 Edition editor · Muhammad Zidnal Falah
 
@@ -44,4 +44,4 @@ Run `npm run lint`, `npm test` and `npm run build`. For unpublished editions pro
 
 ## Bahasa Indonesia
 
-Buka reader/index.html untuk membaca tanpa internet. Pilih bacaan melalui daftar di atas. Tombol Latin mengatur transliterasi. Tombol Arti menampilkan terjemahan Indonesia. Terjemahan selain tawassul masih berupa draf. A− dan A+ mengatur ukuran huruf Arab. Lisensi MIT hanya berlaku untuk kode.
+Buka reader/index.html untuk membaca tanpa internet. Pilih bacaan melalui daftar di atas. Tombol Latin mengatur transliterasi. Tombol Arti menampilkan terjemahan Indonesia. Seluruh terjemahan sudah ditashih oleh Muhammad Zidnal Falah. A− dan A+ mengatur ukuran huruf Arab. Lisensi MIT hanya berlaku untuk kode.
