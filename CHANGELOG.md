@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.0
 
 - Added section and entry routes with static JSON exports, language filters and paginated multilingual search.
 

@@ -10,6 +10,10 @@ PTV Labs publishes five books with 92 sections and 747 entries, including headin
 | [Qasidah Burdah](reader/burdah/index.html) | burdah | 12 | 202 |
 | [Adhiya’ul Lami’](reader/adhiya/index.html) | adhiyaul-lami | 12 | 180 |
 
+[Download v1.0.0 JSON](https://github.com/ptv-labs/maulid-api/releases/download/v1.0.0/maulid-json-v1.0.0.zip) · [Download offline reader](https://github.com/ptv-labs/maulid-api/releases/download/v1.0.0/maulid-reader-v1.0.0.zip)
+
+Extract the reader archive and open reader/index.html. Keep the folders together for navigation.
+
 ## Quick start
 
 Use Node.js 24.12+ (24.x) and npm. From the repository root run `npm ci` then `npm start`. In another terminal run
