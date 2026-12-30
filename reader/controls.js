@@ -2,7 +2,6 @@ const all = [...document.querySelectorAll("section")],
 	menu = document.querySelector("nav select");
 const mode = document.querySelector("#mode"),
 	bar = document.querySelector("progress");
-const original = all[0].cloneNode(true);
 const settings = document.querySelector("#settings");
 const plain = document.querySelector("#plain");
 let visible = [];
@@ -28,9 +27,6 @@ function display() {
 		a.textContent =
 			i === visible.length - 1 ? "Kembali ke awal ↑" : "Bacaan berikutnya →";
 	});
-	if (all[0].hidden && settings.open)
-		document.querySelector("#custom").open = false;
-	document.querySelector("#custom").hidden = all[0].hidden;
 	sync();
 }
 mode.onchange = display;
@@ -45,88 +41,6 @@ function renderArabic() {
 	});
 }
 plain.onchange = renderArabic;
-const fields = document.querySelector("#fields");
-function row(ar = "", latin = "", id = "") {
-	const group = document.createElement("fieldset");
-	for (const [name, value] of [
-		["Arab", ar],
-		["Latin (opsional)", latin],
-		["Terjemahan", id],
-	]) {
-		const label = document.createElement("label"),
-			input = document.createElement("textarea");
-		label.textContent = name;
-		input.dir = name === "Arab" ? "rtl" : "ltr";
-		input.value = value;
-		label.append(input);
-		group.append(label);
-	}
-	const remove = document.createElement("button");
-	remove.textContent = "Hapus bagian ini";
-	remove.onclick = () => group.remove();
-	group.append(remove);
-	fields.append(group);
-}
-function fill() {
-	fields.replaceChildren();
-	original
-		.querySelectorAll("article")
-		.forEach((a) =>
-			row(...[...a.querySelectorAll("p")].map((p) => p.textContent)),
-		);
-}
-function replaceOpening(section) {
-	all[0].replaceWith(section);
-	all[0] = section;
-	readings = undefined;
-	search.value = "";
-	matches.replaceChildren();
-	sample.value = "";
-	checker.querySelector("output").textContent = "";
-	renderArabic();
-	display();
-	settings.open = false;
-	section.scrollIntoView();
-}
-document.querySelector("#add").onclick = () => {
-	if (fields.children.length < 50) {
-		row();
-		fields.lastElementChild.querySelector("textarea").focus();
-	}
-};
-document.querySelector("#restore").onclick = () => {
-	fill();
-	replaceOpening(original.cloneNode(true));
-};
-document.querySelector("#apply").onclick = () => {
-	const rows = [...fields.children].map((group) => {
-		const [arabic, latin, translation] = [
-			...group.querySelectorAll("textarea"),
-		].map((f) => f.value.trim());
-		return { arabic, latin: latin || undefined, translation };
-	});
-	try {
-		customOpening(rows);
-	} catch {
-		document.querySelector("#warning").textContent =
-			"Isi 1–50 bagian. Tiap bagian perlu tulisan Arab dan terjemahan, maksimal 4.000 karakter per kolom.";
-		return;
-	}
-	document.querySelector("#warning").textContent = "";
-	const opening = original.cloneNode(true);
-	opening.querySelectorAll("article").forEach((a) => a.remove());
-	opening.querySelector("h2").textContent = "Tawassul pribadi";
-	for (const r of rows) {
-		const a = original.querySelector("article").cloneNode(true);
-		const [ar, latin, id] = a.querySelectorAll("p");
-		ar.textContent = r.arabic;
-		latin.textContent = r.latin || "";
-		id.textContent = r.translation;
-		opening.querySelector("a").before(a);
-	}
-	replaceOpening(opening);
-};
-fill();
 display();
 addEventListener("scroll", sync, { passive: true });
 

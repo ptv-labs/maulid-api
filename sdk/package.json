@@ -1,12 +1,28 @@
 {
   "name": "@ptv-labs/maulid",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "description": "Typed client and local recitation tools for Maulid API",
-  "repository": {"type":"git","url":"git+https://github.com/ptv-labs/maulid-api.git","directory":"sdk"},
-  "license":"MIT",
-  "type":"module",
-  "files":["dist","LICENSE","README.md"],
-  "exports":{".":{"types":"./dist/index.d.ts","import":"./dist/index.js"}},
-  "types":"./dist/index.d.ts",
-  "scripts":{"build":"tsc -p tsconfig.json","prepack":"npm run build"}
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ptv-labs/maulid-api.git",
+    "directory": "sdk"
+  },
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build"
+  }
 }

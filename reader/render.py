@@ -5,6 +5,11 @@ import os
 from pathlib import Path
 
 STYLE = """
+#about{margin:14px 6%;padding:12px 15px;border:1px solid #d6cfb9;border-radius:14px;background:#fffdf7;scroll-margin-top:12px}
+#about h3{font:normal 23px Georgia,serif;color:#15584a;margin:22px 0 8px}
+#about p{line-height:1.8}
+#about p[lang=ar]{text-align:center;line-height:1.75;font-size:24px}
+#about .byline{text-align:center;font-size:15px;color:#76511d}
 #settings{margin:14px 6%;padding:12px 15px;border:1px solid #d6cfb9;border-radius:14px;background:#fffdf7}
 #settings #find{box-sizing:border-box;width:100%;height:46px;border:1px solid #bfcabe;border-radius:10px;padding:8px;font:inherit}
 #matches button{display:block;width:100%;text-align:left}
@@ -13,10 +18,7 @@ summary{cursor:pointer;font-weight:600;line-height:2}
 #settings label{display:block;margin-top:10px}
 #settings button{padding:8px 12px;margin:5px 0}
 #settings input{width:18px;height:18px;vertical-align:middle;accent-color:#15584a}
-#settings fieldset{min-width:0;margin:12px 0;border:1px solid #d6cfb9;border-radius:10px}
-#settings textarea{width:100%;box-sizing:border-box;display:block;font:inherit;padding:8px;border-radius:8px;border:1px solid #bfcabe}
 .cue{display:none}.guided .cue{display:block;font-size:13px;color:#865319}
-#warning{color:#9d2a10}
 
 #cek summary{cursor:pointer;padding:10px 0;font-weight:600}
 #cek{padding:24px 6%}#cek textarea{display:block;box-sizing:border-box;width:100%;margin:12px 0;font:inherit}
@@ -38,7 +40,10 @@ sample.addEventListener('input',()=>{
  const matches=readings.filter(r=>r.texts.some(t=>(' '+t+' ').includes(' '+q+' ')));
  result.textContent=matches.length?'Cocok dengan '+matches.map(m=>m.name).join(', '):'Potongan ini tidak ditemukan dalam kitab ini.';
 });
-function openCheck(){if(location.hash==='#cek')checker.open=true}
+function openCheck(){
+ if(location.hash==='#cek')checker.open=true;
+ if(location.hash==='#about')document.getElementById('about').open=true;
+}
 addEventListener('hashchange',openCheck);openCheck();
 let size=29;
 function resizeAr(d){size=Math.max(23,Math.min(44,size+d));document.body.style.setProperty('--arab',size+'px')}
@@ -63,20 +68,23 @@ def render(book, root, links):
 <title>{title} · PTV Labs</title><style>{STYLE}
 header a{{display:inline-block;font-size:14px;margin:12px 8px 0 0;padding:6px 10px;border:1px solid #ffffff55}}
 </style><header><small>PTV LABS　✧　{status}</small><h1>{title}</h1>{e(book['author'])}<br>{links}</header>
-<details id="settings"><summary>Atur bacaan &amp; tawassul</summary>
+<details id="settings"><summary>Atur bacaan</summary>
 <label>Cari dalam kitab<input type="search" id="find" dir="auto" placeholder="Misalnya yaa nabii atau rindu"></label>
 <output id="matches" aria-live="polite"></output>
 <label>Susunan bacaan<select id="mode">{options}</select></label>
 <label><input type="checkbox" id="plain"> Arab tanpa harakat</label>
 <label><input type="checkbox" id="guide"> Panduan pembacaan</label>
 <p>Panduan dan versi ringkas mengikuti pilihan penyunting. Sesuaikan dengan kebiasaan majelis.</p>
-<details id="custom"><summary>Ubah tawassul</summary>
-<p>Perubahan hanya berlaku di halaman ini dan hilang saat dimuat ulang.</p>
-<main id="fields"></main><button id="add">Tambah bagian</button>
-<p id="warning" role="alert"></p><button id="apply" class="primary">Pakai tawassul ini</button>
-<button id="restore">Pulihkan bawaan</button></details>
-<details><summary>Tentang kitab</summary><p lang="ar" dir="rtl">{e(profile['titleArabic'])}</p>
-<p lang="ar" dir="rtl">{e(profile['authorArabic'])}</p><p>{e(profile['biography'])}</p><p>{e(profile['history'])}</p></details></details>
+</details>
+<details id="about"><summary>Tentang kitab</summary>
+<p lang="ar" dir="rtl">{e(profile['titleArabic'])}</p>
+<p class="byline">{e(book['title'])} · {e(profile['region'])}</p>
+<h3>Riwayat pengarang</h3>
+<p lang="ar" dir="rtl">{e(profile['authorArabic'])}</p>
+<p>{e(profile['biography'])}</p>
+<h3>Sejarah kitab</h3><p>{e(profile['history'])}</p>
+<h3>Menelusuri bacaan</h3><p>{e(profile['readingGuide'])}</p>
+</details>
 <nav><select aria-label="Pilih bacaan" onchange="location.hash=this.value">"""]
     for i,s in enumerate(sections,1):
         parts.append(f'<option value="{s["id"]}">{i:02} · {e(s["title"].split(" (sisipan")[0])}</option>')

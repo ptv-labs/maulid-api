@@ -1,11 +1,4 @@
-import type {
-	Cue,
-	Mode,
-	ReadingSection,
-	Section,
-	Tawassul,
-	Role,
-} from "./reading.ts";
+import type { Cue, Mode, ReadingSection, Section, Role } from "./reading.ts";
 export * from "./reading.ts";
 export interface Summary {
 	id: string;
@@ -20,6 +13,7 @@ export interface Metadata extends Summary {
 	titleArabic: string;
 	authorArabic: string;
 	biography: string;
+	readingGuide: string;
 	region: string;
 	history: string;
 	genre: string;
@@ -31,7 +25,6 @@ export interface Plan {
 	bookId: string;
 	mode: Mode;
 	sections: ReadingSection[];
-	custom?: boolean;
 }
 export interface Entry {
 	bookId: string;
@@ -91,23 +84,12 @@ export function createClient(
 			throw new RangeError("Expected a positive position");
 		return n;
 	};
-	async function request<T>(
-		path: string,
-		params: object = {},
-		body?: object,
-	): Promise<T> {
+	async function request<T>(path: string, params: object = {}): Promise<T> {
 		const query = new URLSearchParams();
 		for (const [key, v] of Object.entries(params))
 			if (v !== undefined) query.set(key, String(v));
 		const response = await transport(
 			`${base}/${path}${query.size ? `?${query}` : ""}`,
-			body
-				? {
-						method: "POST",
-						headers: { "Content-Type": "application/json" },
-						body: JSON.stringify(body),
-					}
-				: undefined,
 		);
 		if (!response.ok) throw new ApiError(response.status);
 		return response.json() as Promise<T>;
@@ -158,11 +140,6 @@ export function createClient(
 			request<Plan>(`${book(id)}/readings/${encodeURIComponent(mode)}`, {
 				arabic,
 			}),
-		customReading: (
-			id: string,
-			tawassul: Tawassul[],
-			mode: "short" | "full" = "full",
-		) => request<Plan>(`${book(id)}/readings/custom`, {}, { mode, tawassul }),
 	};
 }
 export const { getBook } = createClient();

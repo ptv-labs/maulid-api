@@ -3,8 +3,8 @@
     "titleArabic": "مولد الديبعي",
     "authorArabic": "عبد الرحمن بن علي الديبعي",
     "region": "Yaman",
-    "biography": "Al-Diba’i adalah ulama hadits dan sejarawan dari Zabid, Yaman, yang hidup pada abad ke-15 dan ke-16.",
-    "history": "Kisah kelahiran dan sifat Baginda Nabi disusun dalam prosa dan syair. Di Indonesia, pembacaan Diba’ dikenal dalam tradisi diba’an.",
+    "biography": "Wajihuddin Abdurrahman bin Ali ad-Diba’i lahir di Zabid, Yaman, pada 866 H dan wafat pada 944 H. Di kota yang menjadi salah satu pusat pengajaran Islam di Yaman itu, beliau mendalami hadits dan menulis sejarah. Salah satu karya sejarahnya, Bughyat al-Mustafid fi Akhbar Madinat Zabid, membahas perjalanan kota kelahirannya. Di Indonesia, nama beliau lebih akrab terdengar lewat majelis Diba’an.",
+    "history": "Nama Diba’ yang sering kita dengar berasal dari sebutan pengarangnya, ad-Diba’i. Di banyak pesantren dan kampung di Indonesia, sebutan itu kemudian menjadi nama kegiatan membaca maulid bersama. Pada malam Diba’an, kisah hidup Baginda Nabi dibacakan bergantian dengan syair, shalawat, dan jawaban jamaah.",
     "genre": "maulid",
     "revisions": [
       {
@@ -52,15 +52,20 @@
             "after": "Tidak ada keraguan kata memuji yang di tujukan kepada Baginda Nabi dimana sifat-sifatnya sudah disebut dalam Al-Qur’an. Telah di uraikan pula keutamaanya dalam kitab Taurat, Injil, Zabur dan Al-Qur’an. Dan Allah telah mengumpulkan kepada Baginda Nabi antara melihat Dzatnya dan menerima firman-Nya. Dan Ia menggabungkan nama-Nya dan nama Baginda Nabi untuk mengingatkan akan tingginya derajat Baginda Nabi. Dan Ia menjadikan rahmat dan cahaya untuk alam semesta. Sebab kelahiran Baginda Nabi, Allah penuhi hati manusia dengan rasa gembira."
           }
         ]
+      },
+      {
+        "version": "2.0.0",
+        "summary": "Perluasan riwayat pengarang, sejarah kitab, dan panduan membaca."
       }
-    ]
+    ],
+    "readingGuide": "Perhatikan perubahan suasana pada bacaan ke-15, Aḫdlirû qulûbakum. Pembaca diajak menghadirkan hati menjelang kisah kelahiran Baginda Nabi. Setelah kisah itu, jamaah berdiri melantunkan Yâ Nabî Salâm. Dalam edisi ini, bagian ke-17 tersebut merupakan sisipan dari nazam Barzanji. Seusainya, kisah berlanjut hingga masa pengasuhan oleh Sayyidah Halimah dan uraian tentang akhlak Baginda Nabi."
   },
   "simthuddurar": {
     "titleArabic": "سمط الدرر",
     "authorArabic": "علي بن محمد بن حسين الحبشي",
     "region": "Hadramaut, Yaman",
-    "biography": "Habib Ali al-Habsyi adalah ulama dan penyair Hadramaut yang mengajar di Seiwun pada abad ke-19 hingga awal abad ke-20.",
-    "history": "Karya ini dikenal juga sebagai Maulid Habsyi. Untaian kisah dan pujian kepada Baginda Nabi dibaca dalam majelis maulid di Hadramaut dan Nusantara.",
+    "biography": "Habib Ali bin Muhammad bin Husain al-Habsyi lahir di Qasam, Hadramaut, pada 1259 H. Seiwun kemudian menjadi pusat kegiatan beliau dalam mengajar dan membimbing para santri. Di sana beliau mendirikan Ribath Seiwun, tempat para penuntut ilmu belajar dan tinggal bersama. Beliau wafat di Seiwun pada 1333 H.",
+    "history": "Simthud Durar berarti “untaian mutiara”. Habib Ali menyusun maulid ini pada 1327 H, menjelang akhir hayat beliau. Di Nusantara, kitab ini juga dikenal sebagai Maulid Habsyi. Salah satu hubungan dekatnya dengan Indonesia terjalin melalui putra beliau, Habib Alwi al-Habsyi, yang menetap di Solo. Hingga kini, pembacaan maulid menjadi bagian dari rangkaian haul Habib Ali di kawasan Pasar Kliwon, Solo.",
     "genre": "maulid",
     "revisions": [
       {
@@ -111,15 +116,20 @@
             "after": "Assalamu ‘alayka ayyuhan-nabiyyu wa rahmatullahi wa barakatuh (Semoga keselamatan, kasih sayang, dan barokah dari Allah tercurah kepada Baginda Nabi Muhammad). (3x)"
           }
         ]
+      },
+      {
+        "version": "2.0.0",
+        "summary": "Perluasan riwayat pengarang, sejarah kitab, dan panduan membaca."
       }
-    ]
+    ],
+    "readingGuide": "Di awal kitab, dengarkan bagaimana seruan Yâ Rabbi shalli ‘alâ Muhammad kembali berulang dengan akhir bait yang berbeda-beda. Setelah bagian pujian dan kisah menjelang kelahiran, sampailah kita pada Mahalul Qiyam di bacaan ke-10. Menjelang penutup, pengarang menggambarkan cara Baginda Nabi tersenyum, berjalan, dan bergaul. Gambaran sehari-hari itu membawa pembaca dari kisah kelahiran menuju teladan akhlak beliau."
   },
   "barzanji": {
     "titleArabic": "مولد البرزنجي",
     "authorArabic": "جعفر بن حسن البرزنجي",
     "region": "Madinah",
-    "biography": "Syekh Ja’far al-Barzanji adalah ulama abad ke-18 yang pernah menjadi mufti mazhab Syafi’i di Madinah.",
-    "history": "Karya yang dikenal dengan nama keluarga pengarangnya ini menceritakan nasab dan perjalanan hidup Baginda Nabi. Tradisi pembacaannya di Nusantara sering disebut berzanji.",
+    "biography": "Sayyid Ja’far bin Hasan al-Barzanji hidup di Madinah pada abad ke-18 M. Beliau dikenal sebagai ulama dan mufti mazhab Syafi’i. Sebutan al-Barzanji merujuk pada asal keluarga beliau dari kawasan Barzinjah di Kurdistan. Nama keluarga itulah yang kemudian begitu lekat dengan kitab maulid ini di Nusantara.",
+    "history": "Karya ini dikenal dengan judul ‘Iqd al-Jauhar fi Maulid an-Nabiyy al-Azhar. Dalam tradisi pembacaannya, orang mengenal bentuk natsar, yaitu prosa berirama, dan nazam, yaitu syair dengan pola bait. Di berbagai daerah di Indonesia, kegiatan membacanya disebut berzanji atau barzanjen. Selain pada bulan Rabiul Awal, sebagian keluarga juga membacanya saat menyambut kelahiran anak dan pada acara syukuran.",
     "genre": "maulid",
     "revisions": [
       {
@@ -184,15 +194,20 @@
             "after": "Kemudian pada musim haji beliau sampaikan kepada kabilah-kabilah bahwa beliau adalah Baginda Rasulullah, utusan Allah. Lalu berimanlah enam orang dari golongan Anshar yang Allah khususkan mereka dengan keridhaan-Nya. Pada tahun berikutnya, dua belas orang laki-laki di antara mereka berhaji dan berbai‘at dengan bai‘at yang sebenarnya.\n\nKemudian mereka pulang. Maka Islam muncul di Madinah, yang menjadi tempat berlindung dan tempat menetapnya. Pada tahun ketiga, datanglah tujuh puluh tiga atau tujuh puluh lima pria dan dua orang wanita dari Kabilah Aus dan Khazraj. Lalu mereka berbai‘at kepadanya dan beliau mengangkat dua belas orang sebagai kepala.\n\nMaka orang yang beragama Islam dari Makkah hijrah kepada mereka. Mereka meninggalkan tanah air karena menginginkan apa yang dijanjikan bagi orang yang meninggalkan kekafiran dan menjauhinya.\n\nSuku Quraisy takut beliau segera menyusul sahabat-sahabatnya. Maka mereka berunding untuk membunuhnya, namun Allah memelihara dan menyelamatkannya dari tipu daya mereka. Lalu beliau diizinkan untuk berhijrah. Orangorang musyrik mengintainya agar mereka dapat menempatkan beliau ke lahan kematian menurut anggapan mereka.\n\nLalu beliau keluar dan menaburkan debu di atas kepala mereka. Beliau menuju ke Gua Tsaur dan Abu Bakar Ash-Shiddiq beruntung dapat menyertai beliau. Mereka berdua tinggal di dalamnya selama tiga hari, dan burung-burung merpati dan laba-laba menjaganya. Kemudian keduanya keluar pada malam Senin.\n\nBeliau naik sebaik-baiknya kendaraan (unta). Suraqah mengejarnya, lalu beliau berdo’a dan memohon kepada Allah. Maka kaki-kaki binatang yang dinaiki Suraqah itu masuk ke dalam tanah yang keras dan kuat. Dan Suraqah memohon ampun kepada beliau, maka beliau pun mengampuni."
           }
         ]
+      },
+      {
+        "version": "2.0.0",
+        "summary": "Perluasan riwayat pengarang, sejarah kitab, dan panduan membaca."
       }
-    ]
+    ],
+    "readingGuide": "Bab II menelusuri nasab Baginda Nabi. Bab-bab berikutnya menceritakan kelahiran, masa kecil, pernikahan dengan Sayyidah Khadijah, turunnya wahyu, hingga hijrah ke Madinah. Dalam susunan ini, Mahalul Qiyam berada di antara Bab VI dan Bab VII. Coba dengarkan bunyi akhir kalimatnya saat dibaca nyaring, lalu perhatikan do’a yang berulang di sela-sela kisah. Di situlah jamaah biasa ikut menyahut."
   },
   "burdah": {
     "titleArabic": "قصيدة البردة",
     "authorArabic": "محمد بن سعيد البوصيري",
     "region": "Mesir",
-    "biography": "Imam al-Bushiri adalah penyair Mesir abad ke-13 yang dikenal melalui syair pujian kepada Baginda Nabi.",
-    "history": "Kasidah ini dikenal dengan judul Al-Kawakib ad-Durriyyah fi Madh Khair al-Bariyyah. Edisi PTV menyajikan sepuluh bab di antara tawassul dan do’a penutup.",
+    "biography": "Imam Syarafuddin Muhammad bin Sa’id al-Bushiri adalah penyair Mesir abad ke-13 M. Beliau lahir pada 608 H dan dikenal sebagai murid Syekh Abu al-Abbas al-Mursi, seorang guru dalam Thariqah Syadziliyah. Selain Burdah, beliau juga menyusun Kasidah Hamziyah. Keduanya berisi pujian kepada Baginda Rasulullah ﷺ.",
+    "history": "Judul kasidah ini adalah Al-Kawakib ad-Durriyyah fi Madh Khair al-Bariyyah, yang berarti “Bintang-bintang berkilau dalam pujian kepada sebaik-baik makhluk”. Burdah sendiri berarti kain mantel. Dalam kisah yang masyhur di kalangan pembacanya, Imam al-Bushiri bermimpi diselimuti mantel oleh Baginda Nabi ketika sedang sakit. Kisah ini hidup dalam tradisi penuturan tentang asal sebutan Burdah.",
     "genre": "qasidah",
     "revisions": [
       {
@@ -236,15 +251,20 @@
             "after": "Jangan heran pada pendengki yang berusaha mengingkari. Pura-pura bodoh diri padahal ia cerdas dan memahami."
           }
         ]
+      },
+      {
+        "version": "2.0.0",
+        "summary": "Perluasan riwayat pengarang, sejarah kitab, dan panduan membaca."
       }
-    ]
+    ],
+    "readingGuide": "Kasidah ini dibuka dengan pertanyaan tentang air mata dan rindu. Pada Bab II, penyair beralih menegur hawa nafsunya sendiri. Barulah pada Bab III pujian kepada Baginda Nabi mengalir panjang. Saat melantunkannya, perhatikan huruf mim di ujung bait-bait Arabnya. Rima itulah yang membuat kasidah ini juga dikenal sebagai Mimiyah. Edisi ini memuat sepuluh bab, lalu do’a penutup, tanpa bagian khusus Mahalul Qiyam."
   },
   "adhiyaul-lami": {
     "titleArabic": "الضياء اللامع بذكر مولد النبي الشافع",
     "authorArabic": "عمر بن محمد بن سالم بن حفيظ",
     "region": "Tarim, Yaman",
-    "biography": "Habib Umar bin Hafidz adalah ulama Hadramaut dan pendiri Dar al-Musthafa di Tarim.",
-    "history": "Maulid kontemporer ini mengisahkan perjalanan hidup Baginda Nabi melalui syair, diselingi shalawat dan diakhiri do’a.",
+    "biography": "Habib Umar bin Muhammad bin Salim bin Hafidz lahir di Tarim, Hadramaut, pada 1383 H atau 1963 M. Sejak kecil beliau belajar kepada ayahnya, Habib Muhammad bin Salim bin Hafidz, dan para ulama Tarim. Di kota itu pula beliau mendirikan Dar al-Musthafa, lembaga pendidikan yang menerima santri dari berbagai negara, termasuk Indonesia.",
+    "history": "Adh-Dhiya’ al-Lami’ bi Dzikri Maulid an-Nabi asy-Syafi’ dapat dimaknai sebagai “Cahaya yang bersinar terang dengan mengenang kelahiran Baginda Nabi pemberi syafaat”. Karya ini termasuk maulid kontemporer dari lingkungan keilmuan Hadramaut. Hubungan para santri Indonesia dengan Tarim ikut memperkenalkan bacaan ini di majelis-majelis Nusantara.",
     "genre": "maulid",
     "revisions": [
       {
@@ -259,7 +279,12 @@
         "version": "1.1.0",
         "summary": "Metadata kitab, panduan pembacaan, dan pemeriksaan teks.",
         "changes": []
+      },
+      {
+        "version": "2.0.0",
+        "summary": "Perluasan riwayat pengarang, sejarah kitab, dan panduan membaca."
       }
-    ]
+    ],
+    "readingGuide": "Pada Bagian I, pengarang mengajak kita membayangkan perasaan seorang pecinta saat nama Baginda Nabi disebut. Dari kerinduan itu, syair bergerak menuju kisah para nabi terdahulu dan kabar kelahiran beliau. Mahalul Qiyam berada di antara Bagian IV dan V. Sesudahnya, kita mengikuti kisah masa kecil, turunnya wahyu di Gua Hira, dan perjalanan dakwah. Menjelang akhir, suara penyair berubah menjadi do’a bersama."
   }
 }

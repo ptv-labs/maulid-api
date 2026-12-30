@@ -5,7 +5,7 @@ A dependency-free ESM client for the PTV Labs Maulid API. Supports modern browse
 Install the GitHub release asset with npm.
 
 ```sh
-npm install https://github.com/ptv-labs/maulid-api/releases/download/v1.1.0/ptv-labs-maulid-1.1.0.tgz
+npm install https://github.com/ptv-labs/maulid-api/releases/download/v2.0.0/ptv-labs-maulid-2.0.0.tgz
 ```
 
 Start the API separately with `npm ci && npm start` in the repository root. The default client uses http://127.0.0.1:3000/v1 and does not include any texts.
@@ -20,12 +20,10 @@ const hits = await api.search('yaa nabii salaam', { book: diba.id, lang: 'latin'
 const plan = await api.getReading(diba.id, 'mahalul-qiyam', 'plain')
 console.log(book.titleArabic, hits.total, plan.sections[0]?.cues[1])
 
-// Compose locally. The replacement is never sent over the network.
-const custom = [{ arabic: 'بِسْمِ اللهِ', translation: 'Dengan nama Allah.' }]
-const local = composeReading(diba, 'short', custom)
+const local = composeReading(diba, 'short')
 console.log(plainArabic(local[0].bait[0]))
 ```
 
-Use `listBooks()`, `getBook(id)`, `listSections(id)`, `getSection(id, n)`, `getEntry(id, n, m)`, `getMetadata(id)`, `getQuality(id)` and `getRevisions(id)` for records. Positions start at 1. Use `customReading(id, custom, 'short')` only when you intend to send the replacement to the configured server. HTTP failures throw `ApiError` with a numeric `status`. The optional second argument to `createClient` is a fetch implementation.
+Use `listBooks()`, `getBook(id)`, `listSections(id)`, `getSection(id, n)`, `getEntry(id, n, m)`, `getMetadata(id)`, `getQuality(id)` and `getRevisions(id)` for records. Positions start at 1. HTTP failures throw `ApiError` with a numeric `status`. The optional second argument to `createClient` is a fetch implementation.
 
 The SDK is MIT licensed. Content rights are separate. See the [API reference](https://github.com/ptv-labs/maulid-api#reading-plans) for options.

@@ -15,7 +15,6 @@ import { audit } from "../src/catalog.ts";
 import { api } from "../src/server.ts";
 const books: Book[] = JSON.parse(readFileSync("data/books.json", "utf8"));
 const files = generate(books);
-const custom = [{ arabic: "بِسْمِ اللهِ", translation: "Dengan nama Allah." }];
 test("all plans use original positions, preserve content and expose cues", () => {
 	for (const b of books) {
 		const root = `/v1/books/${b.id}`;
@@ -23,7 +22,12 @@ test("all plans use original positions, preserve content and expose cues", () =>
 			JSON.parse(files.get(`${root}/${path}.json`) ?? "null");
 		const metadata = read("metadata");
 		assert.match(metadata.titleArabic, /[ء-ي]/u);
-		assert.ok(metadata.history && metadata.biography && metadata.authorArabic);
+		assert.ok(
+			metadata.readingGuide &&
+				metadata.history &&
+				metadata.biography &&
+				metadata.authorArabic,
+		);
 		assert.equal(metadata.entryCount, read("quality").entries);
 		for (const m of modes) {
 			const sections = composeReading(b, m);
@@ -75,15 +79,13 @@ test("whole verses and phrases are distinct", () => {
 	assert.equal(a[6].cues[12].repeatPhrase?.count, 4);
 	assert.equal(a[7].cues[1].repeat, 3);
 });
-test("normalization and custom tawassul do not mutate source readings", () => {
+test("normalization and reading modes do not mutate source readings", () => {
 	assert.equal(plainArabic("إِلَى اللّٰـهِ"), "إلى الله");
 	const before = JSON.stringify(books[0]);
-	const plan = composeReading(books[0], "short", custom);
-	assert.equal(plan[0].latin?.[0], null);
+	const plan = composeReading(books[0], "short");
+	assert.deepEqual(plan[0].bait, books[0].sections[0].bait);
 	plan[1].bait[0] = "";
 	assert.equal(JSON.stringify(books[0]), before);
-	assert.throws(() => composeReading(books[0], "doa", custom));
-	assert.throws(() => composeReading(books[0], "full", []));
 });
 test("text audit catches blank fields, repeated words, vowel conflicts and broken Unicode", () => {
 	const b = structuredClone(books[0]);
@@ -100,7 +102,7 @@ test("text audit catches blank fields, repeated words, vowel conflicts and broke
 		issues.includes("repeated-word") && issues.includes("check-vowel-marks"),
 	);
 });
-test("SDK uses live API for readings, filters, custom POST, validation and search", async (t) => {
+test("SDK uses live API for readings, filters, validation and search", async (t) => {
 	const server = api(files).listen(0, "127.0.0.1");
 	t.after(() => {
 		server.close();
@@ -118,25 +120,13 @@ test("SDK uses live API for readings, filters, custom POST, validation and searc
 	assert.equal((await client.listSections(id)).length, 29);
 	assert.equal((await client.getSection(id, 17)).kind, "mahalul-qiyam");
 	const original = await client.getBook(id);
-	const changed = await client.customReading(id, custom, "short");
-	assert.deepEqual(changed.sections, composeReading(original, "short", custom));
-	assert.deepEqual(await client.getBook(id), original);
-	await assert.rejects(
-		client.customReading(id, [{ arabic: "no", translation: "text" }]),
-		(e) => e instanceof ApiError && e.status === 400,
-	);
+	assert.equal("customReading" in client, false);
 	const path = `${base}/books/${id}/readings/custom`;
-	assert.equal((await fetch(path, { method: "OPTIONS" })).status, 204);
-	assert.equal((await fetch(path, { method: "POST", body: "x" })).status, 415);
-	assert.equal(
-		(
-			await fetch(path, {
-				method: "POST",
-				headers: { "content-type": "application/json" },
-				body: "x".repeat(65537),
-			})
-		).status,
-		413,
+	assert.equal((await fetch(path)).status, 404);
+	assert.equal((await fetch(path, { method: "POST" })).status, 405);
+	await assert.rejects(
+		client.getBook("missing"),
+		(e) => e instanceof ApiError && e.status === 404,
 	);
 	const entry = await client.getEntry(id, 17, 2, {
 		arabic: "plain",

@@ -1,6 +1,11 @@
 <!doctype html><html lang=id><meta charset=utf-8>
 <meta name=viewport content="width=device-width,initial-scale=1">
 <title>Maulid Diba’ · PTV Labs</title><style>
+#about{margin:14px 6%;padding:12px 15px;border:1px solid #d6cfb9;border-radius:14px;background:#fffdf7;scroll-margin-top:12px}
+#about h3{font:normal 23px Georgia,serif;color:#15584a;margin:22px 0 8px}
+#about p{line-height:1.8}
+#about p[lang=ar]{text-align:center;line-height:1.75;font-size:24px}
+#about .byline{text-align:center;font-size:15px;color:#76511d}
 #settings{margin:14px 6%;padding:12px 15px;border:1px solid #d6cfb9;border-radius:14px;background:#fffdf7}
 #settings #find{box-sizing:border-box;width:100%;height:46px;border:1px solid #bfcabe;border-radius:10px;padding:8px;font:inherit}
 #matches button{display:block;width:100%;text-align:left}
@@ -9,10 +14,7 @@ summary{cursor:pointer;font-weight:600;line-height:2}
 #settings label{display:block;margin-top:10px}
 #settings button{padding:8px 12px;margin:5px 0}
 #settings input{width:18px;height:18px;vertical-align:middle;accent-color:#15584a}
-#settings fieldset{min-width:0;margin:12px 0;border:1px solid #d6cfb9;border-radius:10px}
-#settings textarea{width:100%;box-sizing:border-box;display:block;font:inherit;padding:8px;border-radius:8px;border:1px solid #bfcabe}
 .cue{display:none}.guided .cue{display:block;font-size:13px;color:#865319}
-#warning{color:#9d2a10}
 
 #cek summary{cursor:pointer;padding:10px 0;font-weight:600}
 #cek{padding:24px 6%}#cek textarea{display:block;box-sizing:border-box;width:100%;margin:12px 0;font:inherit}
@@ -21,20 +23,23 @@ summary{cursor:pointer;font-weight:600;line-height:2}
 
 header a{display:inline-block;font-size:14px;margin:12px 8px 0 0;padding:6px 10px;border:1px solid #ffffff55}
 </style><header><small>PTV LABS　✧　EDISI PTV</small><h1>Maulid Diba’</h1>Wajihuddin Abdurrahman ad-Diba’i<br><a href="simtud/index.html">Simthuddurar</a> <a href="barzanji/index.html">Maulid Barzanji</a> <a href="burdah/index.html">Qasidah Burdah</a> <a href="adhiya/index.html">Adhiya’ul Lami’</a></header>
-<details id="settings"><summary>Atur bacaan &amp; tawassul</summary>
+<details id="settings"><summary>Atur bacaan</summary>
 <label>Cari dalam kitab<input type="search" id="find" dir="auto" placeholder="Misalnya yaa nabii atau rindu"></label>
 <output id="matches" aria-live="polite"></output>
 <label>Susunan bacaan<select id="mode"><option value="full">Lengkap</option><option value="short">Ringkas</option><option value="mahalul-qiyam">Mahalul Qiyam</option><option value="doa">Do’a saja</option><option value="without-tawassul">Tanpa tawassul</option></select></label>
 <label><input type="checkbox" id="plain"> Arab tanpa harakat</label>
 <label><input type="checkbox" id="guide"> Panduan pembacaan</label>
 <p>Panduan dan versi ringkas mengikuti pilihan penyunting. Sesuaikan dengan kebiasaan majelis.</p>
-<details id="custom"><summary>Ubah tawassul</summary>
-<p>Perubahan hanya berlaku di halaman ini dan hilang saat dimuat ulang.</p>
-<main id="fields"></main><button id="add">Tambah bagian</button>
-<p id="warning" role="alert"></p><button id="apply" class="primary">Pakai tawassul ini</button>
-<button id="restore">Pulihkan bawaan</button></details>
-<details><summary>Tentang kitab</summary><p lang="ar" dir="rtl">مولد الديبعي</p>
-<p lang="ar" dir="rtl">عبد الرحمن بن علي الديبعي</p><p>Al-Diba’i adalah ulama hadits dan sejarawan dari Zabid, Yaman, yang hidup pada abad ke-15 dan ke-16.</p><p>Kisah kelahiran dan sifat Baginda Nabi disusun dalam prosa dan syair. Di Indonesia, pembacaan Diba’ dikenal dalam tradisi diba’an.</p></details></details>
+</details>
+<details id="about"><summary>Tentang kitab</summary>
+<p lang="ar" dir="rtl">مولد الديبعي</p>
+<p class="byline">Maulid Diba’ · Yaman</p>
+<h3>Riwayat pengarang</h3>
+<p lang="ar" dir="rtl">عبد الرحمن بن علي الديبعي</p>
+<p>Wajihuddin Abdurrahman bin Ali ad-Diba’i lahir di Zabid, Yaman, pada 866 H dan wafat pada 944 H. Di kota yang menjadi salah satu pusat pengajaran Islam di Yaman itu, beliau mendalami hadits dan menulis sejarah. Salah satu karya sejarahnya, Bughyat al-Mustafid fi Akhbar Madinat Zabid, membahas perjalanan kota kelahirannya. Di Indonesia, nama beliau lebih akrab terdengar lewat majelis Diba’an.</p>
+<h3>Sejarah kitab</h3><p>Nama Diba’ yang sering kita dengar berasal dari sebutan pengarangnya, ad-Diba’i. Di banyak pesantren dan kampung di Indonesia, sebutan itu kemudian menjadi nama kegiatan membaca maulid bersama. Pada malam Diba’an, kisah hidup Baginda Nabi dibacakan bergantian dengan syair, shalawat, dan jawaban jamaah.</p>
+<h3>Menelusuri bacaan</h3><p>Perhatikan perubahan suasana pada bacaan ke-15, Aḫdlirû qulûbakum. Pembaca diajak menghadirkan hati menjelang kisah kelahiran Baginda Nabi. Setelah kisah itu, jamaah berdiri melantunkan Yâ Nabî Salâm. Dalam edisi ini, bagian ke-17 tersebut merupakan sisipan dari nazam Barzanji. Seusainya, kisah berlanjut hingga masa pengasuhan oleh Sayyidah Halimah dan uraian tentang akhlak Baginda Nabi.</p>
+</details>
 <nav><select aria-label="Pilih bacaan" onchange="location.hash=this.value">
 <option value="diba-01">01 · Tawassul</option>
 <option value="diba-02">02 · Ya Rabbi shalli…</option>
@@ -889,7 +894,10 @@ sample.addEventListener('input',()=>{
  const matches=readings.filter(r=>r.texts.some(t=>(' '+t+' ').includes(' '+q+' ')));
  result.textContent=matches.length?'Cocok dengan '+matches.map(m=>m.name).join(', '):'Potongan ini tidak ditemukan dalam kitab ini.';
 });
-function openCheck(){if(location.hash==='#cek')checker.open=true}
+function openCheck(){
+ if(location.hash==='#cek')checker.open=true;
+ if(location.hash==='#about')document.getElementById('about').open=true;
+}
 addEventListener('hashchange',openCheck);openCheck();
 let size=29;
 function resizeAr(d){size=Math.max(23,Math.min(44,size+d));document.body.style.setProperty('--arab',size+'px')}
@@ -932,40 +940,11 @@ function cue(s, i) {
     }
     return result;
 }
-function customOpening(rows) {
-    if (!Array.isArray(rows) || !rows.length || rows.length > 50)
-        throw new RangeError("Expected 1–50 tawassul entries");
-    const valid = (v) => typeof v === "string" &&
-        v.trim().length > 0 &&
-        v.length <= 4000 &&
-        !/[\p{Cc}\u202a-\u202e\u2066-\u2069\ufffd]/u.test(v.replace(/[\n\r\t]/g, ""));
-    for (const r of rows) {
-        if (!r ||
-            !valid(r.arabic) ||
-            !/[ء-ي]/u.test(r.arabic) ||
-            !valid(r.translation) ||
-            (r.latin !== undefined && !valid(r.latin)))
-            throw new TypeError("Invalid tawassul entry");
-    }
-    return {
-        id: "custom-tawassul",
-        title: "Tawassul",
-        kind: "fasal",
-        bait: rows.map((r) => r.arabic),
-        latin: rows.map((r) => r.latin ?? null),
-        idTranslation: rows.map((r) => r.translation),
-        role: rows.map(() => "reading"),
-    };
-}
-function composeReading(book, mode = "full", tawassul) {
+function composeReading(book, mode = "full") {
     if (!modes.includes(mode))
         throw new RangeError("Unknown reading mode");
-    if (tawassul !== undefined && mode !== "full" && mode !== "short")
-        throw new RangeError("Custom opening requires full or short mode");
-    const custom = tawassul === undefined ? null : customOpening(tawassul);
     const hasQiyam = book.sections.some((s) => s.kind === "mahalul-qiyam");
-    return book.sections.flatMap((source, i) => {
-        const s = i === 0 && custom ? custom : source;
+    return book.sections.flatMap((s, i) => {
         const keep = mode === "full" ||
             (mode === "short"
                 ? i < 2 ||
@@ -1008,7 +987,6 @@ const all = [...document.querySelectorAll("section")],
 	menu = document.querySelector("nav select");
 const mode = document.querySelector("#mode"),
 	bar = document.querySelector("progress");
-const original = all[0].cloneNode(true);
 const settings = document.querySelector("#settings");
 const plain = document.querySelector("#plain");
 let visible = [];
@@ -1034,9 +1012,6 @@ function display() {
 		a.textContent =
 			i === visible.length - 1 ? "Kembali ke awal ↑" : "Bacaan berikutnya →";
 	});
-	if (all[0].hidden && settings.open)
-		document.querySelector("#custom").open = false;
-	document.querySelector("#custom").hidden = all[0].hidden;
 	sync();
 }
 mode.onchange = display;
@@ -1051,88 +1026,6 @@ function renderArabic() {
 	});
 }
 plain.onchange = renderArabic;
-const fields = document.querySelector("#fields");
-function row(ar = "", latin = "", id = "") {
-	const group = document.createElement("fieldset");
-	for (const [name, value] of [
-		["Arab", ar],
-		["Latin (opsional)", latin],
-		["Terjemahan", id],
-	]) {
-		const label = document.createElement("label"),
-			input = document.createElement("textarea");
-		label.textContent = name;
-		input.dir = name === "Arab" ? "rtl" : "ltr";
-		input.value = value;
-		label.append(input);
-		group.append(label);
-	}
-	const remove = document.createElement("button");
-	remove.textContent = "Hapus bagian ini";
-	remove.onclick = () => group.remove();
-	group.append(remove);
-	fields.append(group);
-}
-function fill() {
-	fields.replaceChildren();
-	original
-		.querySelectorAll("article")
-		.forEach((a) =>
-			row(...[...a.querySelectorAll("p")].map((p) => p.textContent)),
-		);
-}
-function replaceOpening(section) {
-	all[0].replaceWith(section);
-	all[0] = section;
-	readings = undefined;
-	search.value = "";
-	matches.replaceChildren();
-	sample.value = "";
-	checker.querySelector("output").textContent = "";
-	renderArabic();
-	display();
-	settings.open = false;
-	section.scrollIntoView();
-}
-document.querySelector("#add").onclick = () => {
-	if (fields.children.length < 50) {
-		row();
-		fields.lastElementChild.querySelector("textarea").focus();
-	}
-};
-document.querySelector("#restore").onclick = () => {
-	fill();
-	replaceOpening(original.cloneNode(true));
-};
-document.querySelector("#apply").onclick = () => {
-	const rows = [...fields.children].map((group) => {
-		const [arabic, latin, translation] = [
-			...group.querySelectorAll("textarea"),
-		].map((f) => f.value.trim());
-		return { arabic, latin: latin || undefined, translation };
-	});
-	try {
-		customOpening(rows);
-	} catch {
-		document.querySelector("#warning").textContent =
-			"Isi 1–50 bagian. Tiap bagian perlu tulisan Arab dan terjemahan, maksimal 4.000 karakter per kolom.";
-		return;
-	}
-	document.querySelector("#warning").textContent = "";
-	const opening = original.cloneNode(true);
-	opening.querySelectorAll("article").forEach((a) => a.remove());
-	opening.querySelector("h2").textContent = "Tawassul pribadi";
-	for (const r of rows) {
-		const a = original.querySelector("article").cloneNode(true);
-		const [ar, latin, id] = a.querySelectorAll("p");
-		ar.textContent = r.arabic;
-		latin.textContent = r.latin || "";
-		id.textContent = r.translation;
-		opening.querySelector("a").before(a);
-	}
-	replaceOpening(opening);
-};
-fill();
 display();
 addEventListener("scroll", sync, { passive: true });
 

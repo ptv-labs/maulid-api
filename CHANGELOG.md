@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.0
+
+- Removed the personal opening editor, POST route, SDK customReading method and third composeReading argument. Existing GET paths, default Tawassul and all five modes remain available.
+- Expanded the five author biographies, historical introductions and reading guides. Added a separate About panel in the reader.
+
 ## 1.1.0
 
 - Added five reading modes, recitation cues, optional personal Tawassul and offline controls.

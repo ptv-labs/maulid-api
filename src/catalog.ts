@@ -49,6 +49,7 @@ export function addCatalog(
 		"titleArabic",
 		"authorArabic",
 		"biography",
+		"readingGuide",
 		"history",
 		"region",
 		"genre",
