@@ -52,6 +52,10 @@ test("REST and static paths agree", async (t) => {
 		for (const p of [path, path.slice(0, -5)])
 			assert.equal(await (await fetch(base + p)).text(), body);
 	}
+	const page = await fetch(`${base}/playground/`);
+	assert.equal(page.status, 200);
+	assert.match(page.headers.get("content-type") ?? "", /text\/html/);
+	assert.match(await page.text(), /Jelajah Maulid/);
 	assert.equal((await fetch(`${base}/v1/books/missing`)).status, 404);
 	assert.equal(
 		(await fetch(`${base}/v1/books`, { method: "POST" })).status,

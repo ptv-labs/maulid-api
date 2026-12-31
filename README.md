@@ -14,6 +14,10 @@ PTV Labs publishes five books with 92 sections and 747 entries, including headin
 
 Extract the reader archive and open reader/index.html. Keep the folders together for navigation.
 
+## Interactive playground
+
+Run `npm ci` and `npm start` from the repository root with Node.js 24.12+ (24.x). Open [Jelajah Maulid](http://127.0.0.1:3000/playground/) to search a book, compare Arabic, Latin and Indonesian entries, or copy JSON. The playground uses the local API.
+
 ## Version 2
 
 Existing GET paths remain under `/v1`. The API is read-only. Use the built-in opening or select `without-tawassul`. See the [TypeScript SDK](sdk/README.md) for client examples. The metadata fields `biography`, `history` and `readingGuide` contain Indonesian editorial notes.

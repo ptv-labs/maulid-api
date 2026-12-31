@@ -14,6 +14,13 @@ export function api(files: Map<string, string>) {
 				.end('{"error":"Method not allowed"}');
 			return;
 		}
+		if (/^\/playground\/?$/.test(url.split("?")[0])) {
+			res.setHeader("Content-Type", "text/html; charset=utf-8");
+			res.end(
+				readFileSync(new URL("../playground/index.html", import.meta.url)),
+			);
+			return;
+		}
 		const [status, body] = lookup(url);
 		res.writeHead(status).end(body);
 	});
