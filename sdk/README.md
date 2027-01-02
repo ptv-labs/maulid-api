@@ -1,6 +1,6 @@
 # @ptv-labs/maulid
 
-A dependency-free ESM client for the PTV Labs Maulid API. Supports modern browsers and Node.js with native fetch and structuredClone. TypeScript definitions are included.
+A dependency-free ESM client for the PTV Devs Maulid API. Supports modern browsers and Node.js with native fetch and structuredClone. TypeScript definitions are included.
 
 Install the GitHub release asset with npm.
 

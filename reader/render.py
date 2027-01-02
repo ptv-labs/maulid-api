@@ -65,9 +65,9 @@ def render(book, root, links):
     status = "EDISI PTV" if book["source"]["reviewed"] else "PRATINJAU"
     parts = [f"""<!doctype html><html lang=id><meta charset=utf-8>
 <meta name=viewport content="width=device-width,initial-scale=1">
-<title>{title} · PTV Labs</title><style>{STYLE}
+<title>{title} · PTV Devs</title><style>{STYLE}
 header a{{display:inline-block;font-size:14px;margin:12px 8px 0 0;padding:6px 10px;border:1px solid #ffffff55}}
-</style><header><small>PTV LABS　✧　{status}</small><h1>{title}</h1>{e(book['author'])}<br>{links}</header>
+</style><header><small>PTV DEVS　✧　{status}</small><h1>{title}</h1>{e(book['author'])}<br>{links}</header>
 <details id="settings"><summary>Atur bacaan</summary>
 <label>Cari dalam kitab<input type="search" id="find" dir="auto" placeholder="Misalnya yaa nabii atau rindu"></label>
 <output id="matches" aria-live="polite"></output>
@@ -118,7 +118,7 @@ header a{{display:inline-block;font-size:14px;margin:12px 8px 0 0;padding:6px 10
 <textarea rows="4" dir="auto" id="sample" autocomplete="off"></textarea>
 <output for="sample" aria-live="polite"></output>
 Harakat dan tanda baca diabaikan. Teks yang sama dapat muncul di banyak edisi. Kecocokan tidak membuktikan penggunaan API PTV.</details>""")
-    parts.append(f'<footer id="kredit"><strong>{editor}</strong><br>Penyunting edisi PTV Labs</footer><script>{SCRIPT}</script></html>')
+    parts.append(f'<footer id="kredit"><strong>{editor}</strong><br>Penyunting edisi PTV Devs</footer><script>{SCRIPT}</script></html>')
     path = root/ROUTES[book["id"]]
     path.parent.mkdir(exist_ok=True,parents=True)
     # Preserve authored spaces before line breaks without trailing whitespace in markup.

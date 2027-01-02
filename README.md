@@ -1,6 +1,6 @@
 # Maulid API
 
-PTV Labs publishes five books with 92 sections and 747 entries, including headings and repeated responses. Use the offline reader, serve the generated JSON, or run the HTTP API.
+PTV Devs publishes five books with 92 sections and 747 entries, including headings and repeated responses. Use the offline reader, serve the generated JSON, or run the HTTP API.
 
 | Offline reader | API book ID | Sections | Entries |
 | --- | --- | ---: | ---: |
@@ -117,4 +117,4 @@ Nomor bacaan dan entri dimulai dari 1, termasuk judul dan jawaban jemaah. Gunaka
 
 Buka menu **Atur bacaan** untuk memilih susunan, melihat panduan, atau menampilkan Arab tanpa harakat. Buka **Tentang kitab** untuk membaca riwayat pengarang, sejarah kitab, dan panduan membaca. Buka reader/index.html untuk membaca tanpa internet. Pilih bacaan melalui daftar di atas. Tombol Latin mengatur transliterasi. Tombol Arti menampilkan terjemahan Indonesia. A− dan A+ mengatur ukuran huruf Arab. Lisensi MIT hanya berlaku untuk kode.
 
-Penyunting edisi PTV Labs · Muhammad Zidnal Falah
+Penyunting edisi PTV Devs · Muhammad Zidnal Falah
